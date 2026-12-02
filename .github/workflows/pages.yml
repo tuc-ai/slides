@@ -1,0 +1,42 @@
+name: Publicar no GitHub Pages
+
+# Publica só o site: a página inicial e o HTML gerado de cada documento.
+# context/ e as pastas src/ ficam fora do site.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Montar o site
+        run: |
+          mkdir -p _site/pitch _site/tools
+          cp index.html _site/index.html
+          cp pitch/index.html _site/pitch/index.html
+          cp tools/index.html _site/tools/index.html
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v5
