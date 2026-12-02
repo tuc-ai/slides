@@ -1,0 +1,64 @@
+/* Shared frame (phone and simple window) for the community slides: s11-feed, s12-eventos and s83b-estrutura.
+   Lives in its own early file so slide CSS that loads later can override it. */
+#s83b-estrutura .ph, #s11-feed .ph, #s12-eventos .ph {
+    box-sizing: border-box; display: flex; flex-direction: column; gap: 12px;
+    border: var(--k-phone-border); border-radius: var(--k-phone-radius); background: var(--k-phone-bg);
+    padding: var(--k-phone-pad); box-shadow: var(--k-phone-shadow);
+    font-size: var(--k-fs-micro); line-height: 1.3; color: var(--app-fg);
+}
+#s83b-estrutura .ph .sub, #s11-feed .ph .sub, #s12-eventos .ph .sub, #s83b-estrutura .ph .lbl, #s11-feed .ph .lbl, #s12-eventos .ph .lbl { color: var(--app-muted); }
+#s83b-estrutura .ph .btn, #s11-feed .ph .btn, #s12-eventos .ph .btn { background: var(--app-primary); border-radius: var(--app-r-lg); }
+#s83b-estrutura .ph .pill, #s11-feed .ph .pill, #s12-eventos .ph .pill { background: var(--app-primary-surface); color: var(--app-primary); }
+#s83b-estrutura .ph-top, #s11-feed .ph-top, #s12-eventos .ph-top { display: flex; align-items: center; gap: 8px; }
+#s83b-estrutura .ph-top .i, #s11-feed .ph-top .i, #s12-eventos .ph-top .i { color: var(--app-fg); }
+#s83b-estrutura .win, #s11-feed .win, #s12-eventos .win {
+    box-sizing: border-box; display: flex; flex-direction: column; min-width: 0;
+    border: 1px solid var(--k-tint-line); border-radius: var(--k-r); background: var(--paper);
+    box-shadow: 0 24px 48px -28px rgba(0, 31, 82, .35); font-size: var(--k-fs-micro); line-height: 1.3; color: var(--ink);
+}
+#s83b-estrutura .win-bar, #s11-feed .win-bar, #s12-eventos .win-bar {
+    display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 16px;
+    background: var(--paper-2); border-bottom: 1px solid var(--k-tint-line); border-radius: var(--k-r) var(--k-r) 0 0;
+}
+#s83b-estrutura .win-bar i, #s11-feed .win-bar i, #s12-eventos .win-bar i {
+    width: 12px; height: 12px; border-radius: 50%; background: var(--k-tint-line);
+}
+#s83b-estrutura .url, #s11-feed .url, #s12-eventos .url {
+    margin-left: 12px; padding: 2px 14px; border-radius: var(--k-r-pill); background: var(--paper);
+    font-family: var(--f-mono); font-size: var(--k-fs-micro); color: var(--muted); white-space: nowrap;
+}
+#s83b-estrutura .win-body, #s11-feed .win-body, #s12-eventos .win-body {
+    display: flex; flex-direction: column; gap: 16px; padding: 20px;
+}
+#s83b-estrutura .win-head, #s11-feed .win-head, #s12-eventos .win-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+#s83b-estrutura .win-h, #s11-feed .win-h, #s12-eventos .win-h {
+    display: inline-flex; align-items: center; gap: 10px; font-family: var(--f-display); font-size: 28px; font-weight: 700;
+}
+#s83b-estrutura .i, #s11-feed .i, #s12-eventos .i { width: 22px; height: 22px; flex: none; }
+#s83b-estrutura .ph-h, #s11-feed .ph-h, #s12-eventos .ph-h { font-family: var(--f-display); font-size: 22px; font-weight: 700; }
+#s83b-estrutura .lbl, #s11-feed .lbl, #s12-eventos .lbl { color: var(--muted); font-size: var(--k-fs-micro); }
+#s83b-estrutura .field, #s11-feed .field, #s12-eventos .field { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+#s83b-estrutura .inp, #s11-feed .inp, #s12-eventos .inp {
+    box-sizing: border-box; align-self: stretch; display: flex; align-items: center; height: 44px; padding: 0 12px;
+    border: 1px solid var(--k-tint-line); border-radius: 10px; background: var(--paper); white-space: nowrap;
+}
+#s83b-estrutura .btn, #s11-feed .btn, #s12-eventos .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 48px; padding: 0 20px;
+    border-radius: var(--k-r-pill); background: var(--blue); color: var(--paper); font-weight: 600; white-space: nowrap;
+}
+#s83b-estrutura .btn.sm, #s11-feed .btn.sm, #s12-eventos .btn.sm { height: 40px; padding: 0 16px; }
+#s83b-estrutura .pill, #s11-feed .pill, #s12-eventos .pill {
+    display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border-radius: var(--k-r-pill);
+    background: var(--k-tint); color: var(--blue); font-weight: 600; white-space: nowrap;
+}
+#s83b-estrutura .st, #s11-feed .st, #s12-eventos .st {
+    justify-self: start; padding: 2px 12px; border-radius: var(--k-r-pill); background: var(--k-ok-tint); color: var(--ink); white-space: nowrap;
+}
+#s83b-estrutura .tbl, #s11-feed .tbl, #s12-eventos .tbl { display: flex; flex-direction: column; }
+#s83b-estrutura .tr, #s11-feed .tr, #s12-eventos .tr {
+    display: grid; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid var(--k-tint-line);
+}
+#s83b-estrutura .tr.th, #s11-feed .tr.th, #s12-eventos .tr.th { border-top: 0; padding-top: 0; color: var(--muted); }
+#s83b-estrutura .sub, #s11-feed .sub, #s12-eventos .sub { display: flex; align-items: center; gap: 6px; color: var(--muted); }

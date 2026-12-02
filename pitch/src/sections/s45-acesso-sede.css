@@ -1,0 +1,307 @@
+#s45-acesso-sede .s45-main {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 560px;
+    gap: 40px;
+    align-items: stretch;
+}
+
+/* one member's day: header, then four stops on a rail */
+#s45-acesso-sede .s45-day {
+    --s45-stop-h: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    padding: 28px 32px 32px;
+    border: var(--k-line) solid var(--k-tint-line);
+    border-radius: var(--k-r);
+    background: var(--paper);
+    box-shadow: var(--k-shadow-card);
+}
+
+#s45-acesso-sede .s45-who {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+#s45-acesso-sede .s45-av {
+    flex: none;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--navy);
+    color: var(--on-blue);
+    font-family: var(--f-display);
+    font-size: var(--k-fs-small);
+    font-weight: 700;
+}
+
+#s45-acesso-sede .s45-name {
+    display: flex;
+    flex-direction: column;
+}
+
+#s45-acesso-sede .s45-name b {
+    font-family: var(--f-display);
+    font-size: 30px;
+    line-height: 1.1;
+}
+
+#s45-acesso-sede .s45-name small {
+    font-family: var(--f-mono);
+    font-size: var(--k-fs-micro);
+    color: var(--muted);
+}
+
+#s45-acesso-sede .s45-sum {
+    margin-left: auto;
+    padding: 6px 16px;
+    border-radius: var(--k-r-pill);
+    background: var(--k-tint);
+    color: var(--blue);
+    font-size: var(--k-fs-micro);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+#s45-acesso-sede .s45-track {
+    position: relative;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* the rail runs through the centers of the icon disks (time row 30px + 8px gap + half of 88px) */
+#s45-acesso-sede .s45-rail {
+    position: absolute;
+    left: 12.5%;
+    right: 12.5%;
+    top: calc(50% - var(--s45-stop-h) / 2 + 82px);
+    height: 4px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, var(--blue), var(--k-tint-line));
+    transform-origin: 0 50%;
+}
+
+#s45-acesso-sede .s45-stops {
+    position: relative;
+    height: var(--s45-stop-h);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+#s45-acesso-sede .s45-stop {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+}
+
+#s45-acesso-sede .s45-time {
+    font-family: var(--f-mono);
+    font-size: var(--k-fs-small);
+    font-weight: 600;
+    line-height: 30px;
+    color: var(--blue);
+}
+
+#s45-acesso-sede .s45-ic {
+    width: 88px;
+    height: 88px;
+    margin-bottom: 8px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--paper);
+    border: 3px solid var(--blue);
+    color: var(--blue);
+}
+
+#s45-acesso-sede .s45-ic .i {
+    width: 40px;
+    height: 40px;
+}
+
+#s45-acesso-sede .s45-stop b {
+    font-family: var(--f-display);
+    font-size: 28px;
+    line-height: 1.15;
+}
+
+#s45-acesso-sede .s45-unit {
+    font-size: var(--k-fs-micro);
+    color: var(--muted);
+}
+
+#s45-acesso-sede .s45-how {
+    margin-top: 4px;
+    padding: 4px 14px;
+    border-radius: var(--k-r-pill);
+    border: var(--k-line) dashed var(--k-tint-line);
+    font-size: var(--k-fs-micro);
+    color: var(--ink);
+    white-space: nowrap;
+}
+
+/* headquarters panel: the s52 window */
+#s45-acesso-sede .s45-win {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    border: 1px solid var(--k-tint-line);
+    border-radius: var(--k-r);
+    background: var(--paper);
+    box-shadow: var(--k-shadow-window);
+}
+
+#s45-acesso-sede .s45-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 44px;
+    padding: 0 16px;
+    background: var(--paper-2);
+    border-bottom: 1px solid var(--k-tint-line);
+    border-radius: var(--k-r) var(--k-r) 0 0;
+    font-family: var(--f-mono);
+    font-size: var(--k-fs-micro);
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+#s45-acesso-sede .s45-bar i {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--k-tint-line);
+}
+
+#s45-acesso-sede .s45-bar span {
+    margin-left: 12px;
+}
+
+#s45-acesso-sede .s45-wbody {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px 28px 24px;
+}
+
+#s45-acesso-sede .s45-h {
+    font-family: var(--f-display);
+    font-size: var(--k-fs-small);
+    font-weight: 700;
+    color: var(--ink);
+}
+
+#s45-acesso-sede .s45-total {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--k-tint-line);
+}
+
+#s45-acesso-sede .s45-total b {
+    font-family: var(--f-display);
+    font-size: 48px;
+    line-height: 1;
+    color: var(--blue);
+}
+
+#s45-acesso-sede .s45-total span {
+    font-size: var(--k-fs-micro);
+    color: var(--muted);
+}
+
+#s45-acesso-sede .s45-units,
+#s45-acesso-sede .s45-kinds {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#s45-acesso-sede .s45-units {
+    flex: 1;
+    display: grid;
+    align-content: center;
+    gap: 22px;
+}
+
+#s45-acesso-sede .s45-units li {
+    display: grid;
+    grid-template-columns: 88px minmax(0, 1fr) 56px;
+    align-items: center;
+    gap: 12px;
+    font-size: var(--k-fs-small);
+    color: var(--muted);
+}
+
+#s45-acesso-sede .s45-units i {
+    height: 18px;
+    width: var(--w);
+    border-radius: var(--k-r-pill);
+    background: var(--blue);
+    transform-origin: 0 50%;
+}
+
+#s45-acesso-sede .s45-units b {
+    font-family: var(--f-display);
+    font-size: var(--k-fs-body);
+    text-align: right;
+    color: var(--ink);
+}
+
+#s45-acesso-sede .s45-kinds {
+    margin-top: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+#s45-acesso-sede .s45-kinds li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 44px;
+    padding: 0 14px;
+    border-radius: var(--k-r-sm);
+    background: var(--k-tint);
+    font-size: var(--k-fs-micro);
+    font-weight: 600;
+    color: var(--blue);
+}
+
+#s45-acesso-sede .s45-kinds .i {
+    width: 22px;
+    height: 22px;
+}
+
+/* the day ends in the member record: the same one the CRM reads */
+#s45-acesso-sede .s45-rec {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 20px;
+    border-radius: var(--k-r-sm);
+    background: var(--k-tint);
+    font-size: var(--k-fs-small);
+    color: var(--ink);
+}
+
+#s45-acesso-sede .s45-rec .i {
+    width: 28px;
+    height: 28px;
+    color: var(--blue);
+}

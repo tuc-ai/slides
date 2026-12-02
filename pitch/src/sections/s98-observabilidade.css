@@ -1,0 +1,184 @@
+#s98-observabilidade .sec-main {
+    display: grid;
+    grid-template-columns: 560px 200px 1fr;
+    height: 452px;
+}
+
+#s98-observabilidade .sec-wires {
+    display: block;
+    width: 200px;
+    height: 410px;
+    margin-top: 42px;
+    overflow: visible;
+}
+
+#s98-observabilidade .sec-main {
+    grid-template-columns: 360px 100px 1fr 620px;
+}
+
+#s98-observabilidade .sec-wires {
+    width: 100px;
+    height: 304px;
+}
+
+#s98-observabilidade .obs-dash {
+    margin: 0 0 0 40px;
+    height: 452px;
+    display: flex;
+    flex-direction: column;
+    background: var(--paper);
+    border: 1px solid var(--k-tint-line);
+    border-radius: var(--k-r);
+    box-shadow: var(--k-shadow-window);
+    overflow: hidden;
+}
+
+/* Simple window: the bar, dots and title of s10 to s12. */
+#s98-observabilidade .obs-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 44px;
+    padding: 0 16px;
+    background: var(--paper-2);
+    border-bottom: 1px solid var(--k-tint-line);
+    flex: none;
+}
+
+#s98-observabilidade .obs-dots {
+    display: flex;
+    gap: 8px;
+}
+
+#s98-observabilidade .obs-dots i {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--k-tint-line);
+}
+
+#s98-observabilidade .obs-title {
+    margin: 0 auto 0 12px;
+    padding: 2px 14px;
+    border-radius: var(--k-r-pill);
+    background: var(--paper);
+    font-family: var(--f-mono);
+    font-size: var(--k-fs-micro);
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+#s98-observabilidade .obs-tag {
+    margin-left: auto;
+}
+
+#s98-observabilidade .obs-alert {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 16px 20px 0;
+    height: 56px;
+    padding: 0 12px 0 18px;
+    border-radius: var(--k-r);
+    background: var(--paper);
+    border: 2px solid var(--alert);
+    color: var(--alert);
+    flex: none;
+}
+
+#s98-observabilidade .obs-alert .i {
+    width: 26px;
+    height: 26px;
+    flex: none;
+}
+
+#s98-observabilidade .obs-alert-txt {
+    flex: 1 1 auto;
+    font-size: var(--k-fs-small);
+    font-weight: 700;
+    color: var(--ink);
+    white-space: nowrap;
+}
+
+#s98-observabilidade .obs-fired {
+    padding: 4px 14px;
+    border-radius: var(--k-r-pill);
+    background: var(--alert);
+    color: var(--paper);
+    font-size: var(--k-fs-micro);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+#s98-observabilidade .obs-grid {
+    flex: 1 1 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 14px;
+    padding: 16px 20px 20px;
+    min-height: 0;
+}
+
+#s98-observabilidade .obs-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px 14px;
+    border-radius: var(--k-r);
+    border: var(--k-line) solid var(--k-tint-line);
+    background: var(--paper);
+    min-height: 0;
+}
+
+#s98-observabilidade .obs-ph {
+    font-size: var(--k-fs-micro);
+    font-weight: 600;
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+#s98-observabilidade .obs-chart {
+    display: block;
+    width: 100%;
+    flex: 1 1 auto;
+    min-height: 0;
+}
+
+#s98-observabilidade .obs-grid-l {
+    fill: none;
+    stroke: var(--k-tint-line);
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+}
+
+#s98-observabilidade .obs-line {
+    fill: none;
+    stroke: var(--blue);
+    stroke-width: 3;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+}
+
+#s98-observabilidade .obs-area {
+    fill: var(--k-tint);
+}
+
+#s98-observabilidade .obs-limit {
+    fill: none;
+    stroke: var(--alert);
+    stroke-width: 2;
+    stroke-dasharray: 6 6;
+    vector-effect: non-scaling-stroke;
+}
+
+#s98-observabilidade .obs-b {
+    fill: var(--blue);
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+}
+
+#s98-observabilidade .obs-b.obs-hot {
+    fill: var(--alert);
+}

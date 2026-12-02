@@ -1,0 +1,235 @@
+#s06-quem-usa .k-body {
+    gap: 40px;
+}
+
+#s06-quem-usa .k-h2 em {
+    white-space: nowrap;
+}
+
+#s06-quem-usa .s06-stage {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 200px minmax(0, 1fr);
+}
+
+#s06-quem-usa .s06-panel {
+    justify-content: center;
+    gap: 20px;
+    padding: 24px 32px;
+    font-size: 24px;
+    line-height: 1.3;
+}
+
+#s06-quem-usa .s06-panel-top {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+#s06-quem-usa .s06-panel-top p {
+    margin-top: 6px;
+    font-size: var(--k-fs-small);
+}
+
+/* surface cues: the deck phone and window frames, scaled down */
+#s06-quem-usa .s06-ph {
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 62px;
+    height: 104px;
+    padding: 8px 7px;
+    border: 4px solid var(--ink);
+    border-radius: 16px;
+    background: var(--app-bg);
+    box-shadow: var(--k-shadow-window);
+}
+
+#s06-quem-usa .s06-ph i {
+    height: 9px;
+    border-radius: 3px;
+    background: var(--app-primary-surface);
+}
+
+#s06-quem-usa .s06-ph i:first-child {
+    height: 24px;
+    border-radius: 5px;
+    background: var(--app-primary);
+}
+
+#s06-quem-usa .s06-ph i:last-child {
+    width: 60%;
+}
+
+#s06-quem-usa .s06-win {
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    width: 148px;
+    height: 104px;
+    border: var(--k-line) solid var(--k-tint-line);
+    border-radius: var(--k-r-sm);
+    background: var(--paper);
+    box-shadow: var(--k-shadow-window);
+    overflow: hidden;
+}
+
+#s06-quem-usa .s06-win-bar {
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    height: 24px;
+    padding: 0 8px;
+    background: var(--paper-2);
+    border-bottom: 1px solid var(--k-tint-line);
+}
+
+#s06-quem-usa .s06-win-bar i {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--k-tint-line);
+}
+
+#s06-quem-usa .s06-win-bar b {
+    flex: 1;
+    height: 10px;
+    margin-left: 6px;
+    border-radius: var(--k-r-pill);
+    background: var(--paper);
+}
+
+#s06-quem-usa .s06-win-body {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    padding: 8px;
+}
+
+#s06-quem-usa .s06-win-body i {
+    padding: 4px;
+    border-radius: 5px;
+    background: var(--k-tint);
+}
+
+#s06-quem-usa .s06-win-body i::before,
+#s06-quem-usa .s06-win-body i::after {
+    content: "";
+    display: block;
+    height: 15px;
+    margin-bottom: 4px;
+    border: 1px solid var(--k-tint-line);
+    border-radius: 3px;
+    background: var(--paper);
+}
+
+#s06-quem-usa .s06-win-body i:last-child::after {
+    display: none;
+}
+
+#s06-quem-usa .s06-list {
+    display: grid;
+    gap: 8px;
+}
+
+#s06-quem-usa .s06-list li {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--ink);
+    white-space: nowrap;
+}
+
+#s06-quem-usa .s06-list .i {
+    color: var(--blue);
+}
+
+/* link: one base behind the two surfaces, in the spirit of the s05 hub */
+#s06-quem-usa .s06-link {
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+#s06-quem-usa .s06-wire {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 100%;
+    height: 8px;
+    margin-top: -4px;
+}
+
+#s06-quem-usa .s06-wire path {
+    fill: none;
+    stroke: var(--k-tint-line);
+    stroke-width: 4;
+    stroke-linecap: round;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+}
+
+#s06-quem-usa .s06-base {
+    position: relative;
+    width: 152px;
+    height: 152px;
+    border-radius: 50%;
+    background: var(--k-tint);
+    border: var(--k-line) solid var(--k-tint-line);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+#s06-quem-usa .s06-base .k-logo {
+    --k-logo-size: 60px;
+}
+
+#s06-quem-usa .s06-base-t {
+    font-family: var(--f-display);
+    font-size: var(--k-fs-micro);
+    font-weight: 700;
+    color: var(--navy);
+    white-space: nowrap;
+}
+
+/* legend: the three status chips and what each one means */
+#s06-quem-usa .s06-legend {
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    padding-top: 24px;
+    border-top: var(--k-line) solid var(--gray);
+}
+
+#s06-quem-usa .s06-legend-h {
+    flex: none;
+    font-size: var(--k-fs-small);
+    font-weight: 700;
+    line-height: 1.35;
+    color: var(--ink);
+}
+
+#s06-quem-usa .s06-keys {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+#s06-quem-usa .s06-keys li {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: var(--k-fs-small);
+    color: var(--muted);
+    white-space: nowrap;
+}

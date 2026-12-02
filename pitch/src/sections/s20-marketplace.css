@@ -1,0 +1,21 @@
+#s20-marketplace .k-body { gap: 24px; }
+#s20-marketplace .s20-win { flex: 1; min-height: 0; }
+#s20-marketplace .s20-filters { display: flex; align-items: center; gap: 12px; padding: 0 22px 8px; }
+#s20-marketplace .s20-flabel { color: var(--bo-muted); margin-right: 4px; }
+#s20-marketplace .s20-fon { border-color: var(--bo-ink); color: var(--bo-ink); }
+#s20-marketplace .s20-table { margin: 0 22px 18px; border: 1px solid var(--bo-line); border-radius: 12px; overflow: hidden; background: var(--bo-canvas); }
+#s20-marketplace .s20-row { position: relative; display: grid; grid-template-columns: minmax(0, 2.8fr) 1fr 1.2fr .85fr 1.3fr; align-items: center; gap: 16px; padding: 12px 20px; border-top: 1px solid var(--bo-line); color: var(--bo-ink); }
+#s20-marketplace .s20-row--head { border-top: 0; background: var(--bo-lane); color: var(--bo-muted); padding-block: 12px; }
+#s20-marketplace .s20-prod { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+#s20-marketplace .s20-prod b { font-weight: 700; }
+#s20-marketplace .s20-prod small { display: flex; align-items: center; gap: 10px; font-size: var(--bo-fs); color: var(--bo-muted); }
+#s20-marketplace .s20-owner { padding: 0 10px; border: 1px solid var(--bo-line); border-radius: 999px; background: var(--bo-lane); color: var(--bo-ink); white-space: nowrap; }
+#s20-marketplace .s20-num { font-variant-numeric: tabular-nums; }
+#s20-marketplace .s20-pill { display: inline-flex; align-items: center; gap: 8px; min-height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--bo-line); white-space: nowrap; }
+#s20-marketplace .s20-pill i { width: 10px; height: 10px; border-radius: 50%; background: currentColor; }
+#s20-marketplace .s20-pill--ok { background: var(--bo-green-tint); border-color: transparent; color: var(--bo-green); }
+#s20-marketplace .s20-pill--wait { background: var(--bo-canvas); color: var(--bo-ink); }
+#s20-marketplace .s20-pill--wait i { background: var(--bo-amber); }
+#s20-marketplace .s20-pub { position: relative; display: inline-grid; justify-items: start; }
+#s20-marketplace .s20-pub > * { grid-area: 1 / 1; }
+#s20-marketplace .s20-pub-old { opacity: 0; }

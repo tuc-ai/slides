@@ -1,0 +1,66 @@
+#s83-apendice .k-lede {
+    text-wrap: balance;
+}
+
+#s83-apendice .s83-groups {
+    margin-top: auto;
+    display: grid;
+    gap: var(--k-gap-sm);
+}
+
+#s83-apendice .s83-h {
+    color: var(--on-blue-soft);
+}
+
+#s83-apendice .s83-h ~ .s83-h {
+    margin-top: var(--k-gap-sm);
+}
+
+#s83-apendice .s83-index {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: var(--k-gap-sm) 32px;
+}
+
+
+
+#s83-apendice .s83-item {
+    border-top: var(--k-line) solid var(--k-dark-line);
+}
+
+#s83-apendice .s83-item a {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-top: var(--k-gap-sm);
+    font-family: var(--f-display);
+    font-size: var(--k-fs-body);
+    font-weight: 700;
+    line-height: 1.15;
+    white-space: nowrap;
+}
+
+#s83-apendice .s83-ic {
+    flex: none;
+    width: 56px;
+    height: 56px;
+    border-radius: var(--k-r);
+    background: var(--k-dark-card);
+    color: var(--yellow);
+    display: grid;
+    place-items: center;
+}
+
+#s83-apendice .s83-ic .i {
+    width: 28px;
+    height: 28px;
+}
+
+/* Twelve product entries in six short columns; smaller marks keep two rows. */
+#s83-apendice .s83-prod { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--k-gap-sm) 20px; }
+#s83-apendice .s83-prod .s83-ic { width: 44px; height: 44px; }
+#s83-apendice .s83-prod .s83-ic .i { width: 22px; height: 22px; }
+#s83-apendice .s83-prod .s83-item a { gap: 10px; font-size: var(--k-fs-micro); }

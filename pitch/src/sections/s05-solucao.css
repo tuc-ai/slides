@@ -1,0 +1,115 @@
+#s05-solucao .s05c-grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    align-content: start;
+}
+
+#s05-solucao .s05c-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 28px;
+    border: var(--k-line) solid var(--k-tint-line);
+    border-radius: var(--k-r);
+    background: var(--paper);
+    box-shadow: var(--k-shadow-card);
+}
+
+#s05-solucao .s05c-ic {
+    width: 56px;
+    height: 56px;
+    border-radius: var(--k-r-sm);
+    background: var(--k-tint);
+    color: var(--blue);
+    display: grid;
+    place-items: center;
+}
+
+#s05-solucao .s05c-ic .i {
+    width: 28px;
+    height: 28px;
+}
+
+#s05-solucao .s05c-card h3 {
+    margin: 4px 0 0;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-family: var(--f-display);
+    font-size: var(--k-fs-card-h);
+    font-weight: 700;
+    color: var(--ink);
+}
+
+#s05-solucao .s05c-gain {
+    margin: 0;
+    font-size: var(--k-fs-small);
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--ink);
+    text-wrap: balance;
+}
+
+#s05-solucao .s05c-vs {
+    margin: auto 0 0;
+    padding-top: 14px;
+    border-top: 1px solid var(--k-tint-line);
+    font-size: var(--k-fs-micro);
+    line-height: 1.35;
+    color: var(--muted);
+}
+
+#s05-solucao .s05c-vs span {
+    display: block;
+    margin-bottom: 2px;
+    font-family: var(--f-mono);
+    font-size: var(--k-fs-micro);
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--blue);
+}
+
+#s05-solucao .s05-answers {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+}
+
+#s05-solucao .s05-answers li {
+    padding-top: 24px;
+    border-top: var(--k-line) solid var(--gray);
+    font-size: 24px;
+    line-height: 1.35;
+    color: var(--muted);
+    text-wrap: pretty;
+}
+
+#s05-solucao .s05-q {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    font-size: var(--k-fs-small);
+    font-weight: 700;
+    color: var(--ink);
+}
+
+#s05-solucao .s05-q .i {
+    width: 24px;
+    height: 24px;
+    color: var(--ok);
+}
+
+
+#s05-solucao .k-body { gap: 40px; }
+#s05-solucao .s05-q .i { width: 22px; height: 22px; }

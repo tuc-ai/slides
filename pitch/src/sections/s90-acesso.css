@@ -1,0 +1,13 @@
+/* Security blocks s90 to s99: each index pill is a jump link to a sibling block. The anchor fills the pill,
+   so a click anywhere on it opens the block instead of falling through to the stage. */
+#s90-acesso .sec-index a, #s91-permissoes .sec-index a, #s92-auditoria .sec-index a, #s93-criptografia .sec-index a,
+#s94-chaves .sec-index a, #s95-lgpd .sec-index a, #s96-nuvem .sec-index a, #s97-perimetro .sec-index a,
+#s98-observabilidade .sec-index a, #s99-operacao .sec-index a {
+    align-self: stretch;
+    justify-self: stretch;
+    display: grid;
+    place-items: center;
+    margin: 0 -16px;
+    padding: 0 16px;
+    border-radius: inherit;
+}

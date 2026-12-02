@@ -1,0 +1,139 @@
+#s47-acesso-catraca .s47-main {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 760px minmax(0, 1fr);
+    gap: 64px;
+    align-items: center;
+}
+
+#s47-acesso-catraca .s47-art {
+    height: 100%;
+    max-height: 500px;
+    display: grid;
+    place-items: center;
+    border-radius: var(--k-r-lg);
+    background: radial-gradient(420px 300px at 50% 40%, var(--paper), var(--k-tint));
+    border: var(--k-line) solid var(--k-tint-line);
+}
+
+#s47-acesso-catraca .s47-art svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+#s47-acesso-catraca .s47-floor { fill: none; stroke: var(--k-tint-line); stroke-width: 4; stroke-linecap: round; }
+#s47-acesso-catraca .s47-cab { fill: var(--paper); stroke: var(--navy); stroke-width: 4; }
+#s47-acesso-catraca .s47-led--stop { fill: var(--yellow); opacity: 0; }
+#s47-acesso-catraca .s47-led--go { fill: var(--app-success); }
+#s47-acesso-catraca .s47-flaps rect { fill: rgba(0, 76, 158, 0.16); stroke: var(--blue); stroke-width: 3; }
+#s47-acesso-catraca .s47-flaps { opacity: 0; }
+#s47-acesso-catraca .s47-flaps--open { opacity: 1; }
+#s47-acesso-catraca .s47-go { fill: none; stroke: var(--ok); stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+#s47-acesso-catraca .s47-pole { fill: var(--ink); }
+#s47-acesso-catraca .s47-dev { fill: var(--ink); }
+#s47-acesso-catraca .s47-screen { fill: var(--navy); }
+#s47-acesso-catraca .s47-face { fill: var(--on-blue-soft); }
+#s47-acesso-catraca .s47-brk { fill: none; stroke: var(--app-success); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; transform-box: fill-box; transform-origin: center; }
+#s47-acesso-catraca .s47-ok { transform-box: fill-box; transform-origin: center; }
+#s47-acesso-catraca .s47-ok circle { fill: var(--ok); stroke: var(--paper); stroke-width: 4; }
+#s47-acesso-catraca .s47-ok path { fill: none; stroke: var(--on-blue); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+
+#s47-acesso-catraca .s47-side {
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+    min-width: 0;
+}
+
+#s47-acesso-catraca .s47-steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 16px;
+}
+
+#s47-acesso-catraca .s47-steps li {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 20px 28px;
+    border: var(--k-line) solid var(--gray);
+    border-radius: var(--k-r);
+    background: var(--paper);
+}
+
+#s47-acesso-catraca .s47-steps li > span:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+#s47-acesso-catraca .s47-n {
+    flex: none;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--k-tint);
+    color: var(--blue);
+    font-family: var(--f-mono);
+    font-size: var(--k-fs-small);
+    font-weight: 700;
+}
+
+#s47-acesso-catraca .s47-steps li:last-child .s47-n {
+    background: var(--ok);
+    color: var(--on-blue);
+}
+
+#s47-acesso-catraca .s47-steps b {
+    font-family: var(--f-display);
+    font-size: 30px;
+    line-height: 1.15;
+}
+
+#s47-acesso-catraca .s47-steps small {
+    font-size: var(--k-fs-small);
+    color: var(--muted);
+}
+
+#s47-acesso-catraca .s47-where {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+#s47-acesso-catraca .s47-where-h {
+    font-family: var(--f-display);
+    font-size: var(--k-fs-micro);
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+#s47-acesso-catraca .s47-pills {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#s47-acesso-catraca .s47-pills li {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    height: 52px;
+    padding: 0 20px 0 16px;
+    border-radius: var(--k-r-pill);
+    background: var(--k-tint);
+    color: var(--blue);
+    font-size: var(--k-fs-small);
+    font-weight: 600;
+}

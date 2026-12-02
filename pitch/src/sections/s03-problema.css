@@ -1,0 +1,119 @@
+#s03-problema .s03-grid {
+    flex: 1;
+    min-height: 0;
+}
+
+#s03-problema .k-card {
+    gap: 20px;
+}
+
+#s03-problema .s03-art {
+    position: relative;
+    height: 180px;
+    border-radius: var(--k-r);
+    background: var(--k-tint);
+    color: var(--blue);
+    display: grid;
+    place-items: center;
+    margin-bottom: 8px;
+    overflow: hidden;
+}
+
+#s03-problema .s03-id {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 96px;
+    height: 96px;
+    margin: -48px 0 0 -48px;
+    display: grid;
+    place-items: center;
+    border-radius: 24px;
+    background: var(--paper);
+    border: var(--k-line) solid var(--k-tint-line);
+    transform: translate(var(--x), var(--y)) rotate(var(--r));
+}
+
+#s03-problema .s03-id .i {
+    width: 56px;
+    height: 56px;
+}
+
+#s03-problema .s03-gear .i {
+    width: 104px;
+    height: 104px;
+    display: block;
+}
+
+#s03-problema .s03-gear {
+    color: var(--muted);
+}
+
+#s03-problema .s03-badge {
+    position: absolute;
+    left: calc(50% + 28px);
+    top: calc(50% + 8px);
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--paper);
+    border: var(--k-line) solid var(--blue);
+    display: grid;
+    place-items: center;
+}
+
+#s03-problema .s03-badge .i {
+    width: 32px;
+    height: 32px;
+}
+
+#s03-problema .s03-omni {
+    width: 360px;
+    height: 120px;
+    overflow: visible;
+}
+
+#s03-problema .s03-node rect {
+    fill: var(--paper);
+    stroke: var(--k-tint-line);
+    stroke-width: 2;
+}
+
+#s03-problema .s03-node use {
+    color: var(--blue);
+}
+
+#s03-problema .s03-stroke {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+#s03-problema .s03-link {
+    fill: none;
+    stroke: var(--muted);
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+}
+
+#s03-problema .s03-cut {
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+#s03-problema .s03-cut circle {
+    fill: var(--paper);
+    stroke: var(--alert);
+    stroke-width: 2;
+}
+
+#s03-problema .s03-cut path {
+    fill: none;
+    stroke: var(--alert);
+    stroke-width: 3;
+    stroke-linecap: round;
+}

@@ -1,0 +1,118 @@
+#s87c-chamados .k-body { gap: var(--k-gap-sm); }
+#s87c-chamados .fm-grid {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 360px 64px 400px minmax(0, 1fr);
+    gap: var(--k-gap-sm);
+    align-items: center;
+}
+#s87c-chamados .fm-phone {
+    border: var(--k-phone-border);
+    border-radius: var(--k-phone-radius);
+    background: var(--k-phone-bg);
+    box-shadow: var(--k-phone-shadow);
+    padding: var(--k-phone-pad);
+}
+#s87c-chamados .fm-screen {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: var(--app-fg);
+}
+#s87c-chamados .fm-ph { margin: 0 0 2px; font: 700 var(--k-fs-small)/1.1 var(--f-display); white-space: nowrap; }
+#s87c-chamados .fm-lbl { margin: 6px 0 0; font: 600 var(--k-fs-micro)/1.1 var(--f-body); letter-spacing: .06em; text-transform: uppercase; color: var(--app-muted); }
+#s87c-chamados .fm-field {
+    margin: 0;
+    padding: 10px 12px;
+    border: 1px solid var(--app-border);
+    border-radius: var(--app-r-lg);
+    background: var(--app-card);
+    font: 500 var(--k-fs-micro)/1.2 var(--f-body);
+}
+#s87c-chamados .fm-area { min-height: 72px; }
+#s87c-chamados .fm-send {
+    margin-top: 10px;
+    display: grid;
+    place-items: center;
+    height: 48px;
+    border-radius: var(--app-r-lg);
+    background: var(--app-primary);
+    color: var(--app-card);
+    font: 600 var(--k-fs-micro)/1 var(--f-body);
+}
+#s87c-chamados .fm-flow { display: grid; place-items: center; }
+#s87c-chamados .fm-arrow { width: 48px; height: 48px; color: var(--blue); }
+#s87c-chamados .fm-col {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+    border-radius: var(--k-r);
+    background: var(--paper-2);
+    min-width: 0;
+}
+#s87c-chamados .fm-col-h {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    font: 700 var(--k-fs-small)/1 var(--f-display);
+    color: var(--navy);
+}
+#s87c-chamados .fm-dot { flex: none; width: 12px; height: 12px; border-radius: 50%; background: var(--k-tint-line); }
+#s87c-chamados .fm-n { margin-left: auto; font: 600 20px/1 var(--f-body); color: var(--muted); }
+#s87c-chamados .fm-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 14px 16px;
+    border-radius: var(--k-r-sm);
+    background: var(--paper);
+    border: var(--k-line) solid var(--k-tint-line);
+}
+#s87c-chamados .fm-card-new { border-color: var(--blue); box-shadow: var(--k-shadow-mark), var(--k-shadow-card); }
+#s87c-chamados .fm-code { font: 600 20px/1 var(--f-mono); color: var(--muted); }
+#s87c-chamados .fm-card b { font: 700 var(--k-fs-small)/1.15 var(--f-body); color: var(--ink); }
+#s87c-chamados .fm-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+#s87c-chamados .fm-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 32px;
+    padding: 0 12px;
+    border-radius: var(--k-r-pill);
+    background: var(--k-tint);
+    color: var(--navy);
+    font: 600 20px/1 var(--f-body);
+    white-space: nowrap;
+}
+#s87c-chamados .fm-pill .i { width: 18px; height: 18px; }
+#s87c-chamados .fm-ok { background: var(--k-ok-tint); color: var(--ok); }
+#s87c-chamados .fm-sla {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px 28px;
+    border-radius: var(--k-r);
+    background: var(--paper);
+    border: var(--k-line) solid var(--k-tint-line);
+    box-shadow: var(--k-shadow-card);
+    min-width: 0;
+}
+#s87c-chamados .fm-sla-h { margin: 0; font: 700 var(--k-fs-card-h)/1.1 var(--f-display); color: var(--navy); }
+#s87c-chamados .fm-rules { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+#s87c-chamados .fm-rules li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    font: 500 var(--k-fs-small)/1.2 var(--f-body);
+    color: var(--ink);
+}
+#s87c-chamados .fm-rules .k-chip { flex: none; }
+#s87c-chamados .fm-tbl { width: 100%; border-collapse: collapse; font: 500 20px/1.2 var(--f-body); color: var(--ink); }
+#s87c-chamados .fm-tbl caption { caption-side: top; text-align: left; padding: 6px 0 10px; font: 700 var(--k-fs-small)/1.1 var(--f-body); color: var(--navy); }
+#s87c-chamados .fm-tbl th, #s87c-chamados .fm-tbl td { text-align: left; padding: 9px 12px; border-top: var(--k-line) solid var(--k-tint-line); }
+#s87c-chamados .fm-tbl thead th { font-weight: 600; color: var(--muted); border-top: 0; background: var(--paper-2); }
+#s87c-chamados .fm-tbl tbody th { font: 700 20px/1.2 var(--f-body); color: var(--navy); }

@@ -1,0 +1,96 @@
+/* the lede is two sentences, one per line: the counts, then where the detail is */
+#s60-seguranca .k-lede {
+    max-width: none;
+}
+
+#s60-seguranca .sec-grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: var(--k-line);
+    background: var(--k-tint-line);
+    border: var(--k-line) solid var(--k-tint-line);
+    border-radius: var(--k-r-lg);
+    overflow: hidden;
+}
+
+#s60-seguranca .sec-tile {
+    display: flex;
+    min-width: 0;
+    background: var(--paper);
+}
+
+/* the whole tile is the jump link to its block slide in the appendix */
+#s60-seguranca .sec-tile .k-jump {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+    padding: 0 22px;
+    border-radius: var(--k-r);
+}
+
+/* the grid clips at its rounded edge: the focus ring goes inside the tile */
+#s60-seguranca .sec-tile .k-jump:focus-visible {
+    outline-offset: -12px;
+}
+
+#s60-seguranca .sec-tile-top {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+#s60-seguranca .sec-tile-ic {
+    flex: none;
+    width: 48px;
+    height: 48px;
+    border-radius: var(--k-r-sm);
+    background: var(--k-tint);
+    color: var(--blue);
+    display: grid;
+    place-items: center;
+}
+
+#s60-seguranca .sec-tile-ic .i {
+    width: 26px;
+    height: 26px;
+}
+
+#s60-seguranca .sec-name {
+    font-family: var(--f-display);
+    font-size: var(--k-fs-body);
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--ink);
+    white-space: nowrap;
+}
+
+#s60-seguranca .sec-line {
+    font-size: var(--k-fs-small);
+    line-height: 1.35;
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+#s60-seguranca .sec-tile .k-chip {
+    margin-top: 8px;
+}
+
+/* A partial count is not a full "Em produção": neutral chip, green icon. */
+#s60-seguranca .k-chip.sec-part {
+    background: var(--paper);
+    color: var(--ink);
+    border: var(--k-line) solid var(--k-tint-line);
+}
+
+#s60-seguranca .k-chip.sec-part .i {
+    color: var(--ok);
+}

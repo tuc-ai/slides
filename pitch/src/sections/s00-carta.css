@@ -1,0 +1,53 @@
+#s00-carta {
+    overflow: hidden;
+}
+
+#s00-carta .cv-half {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 50%;
+    background:
+        radial-gradient(1000px 760px at 50% 46%, var(--blue), var(--navy) 58%, var(--navy-deep));
+    background-size: 200% 100%;
+    will-change: transform;
+}
+
+#s00-carta .cv-l {
+    left: 0;
+    background-position: left center;
+}
+
+#s00-carta .cv-r {
+    right: 0;
+    background-position: right center;
+}
+
+#s00-carta .cv-seal {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--k-gap);
+}
+
+#s00-carta .k-logo {
+    --k-logo-size: 360px;
+    flex-direction: column;
+    gap: var(--k-gap);
+}
+
+#s00-carta .cv-to {
+    font-family: var(--f-display);
+    font-size: var(--k-fs-eyebrow);
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--yellow);
+}
+
+@media print {
+    #s00-carta { display: none !important; }
+}

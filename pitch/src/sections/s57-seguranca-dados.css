@@ -1,0 +1,166 @@
+/* Security types (s57, s58, s59): one layout for the three slides, kept here so the trio reads the same.
+   Each slide CSS holds only its own illustration. */
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-main {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 640px;
+    gap: 64px;
+    align-items: center;
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-text {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    min-width: 0;
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .k-head {
+    gap: 20px;
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-h {
+    font-size: 88px;
+    line-height: 1.02;
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-h em {
+    display: block;
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-tiles {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 12px;
+}
+
+/* the whole tile is the jump link to the block slide in the appendix */
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-tile {
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr) max-content 24px;
+    align-items: center;
+    gap: 20px;
+    padding: 14px 20px 14px 16px;
+    border: var(--k-line) solid var(--k-tint-line);
+    border-radius: var(--k-r);
+    background: var(--paper);
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-ic {
+    width: 52px;
+    height: 52px;
+    border-radius: var(--k-r-sm);
+    display: grid;
+    place-items: center;
+    background: var(--k-tint);
+    color: var(--blue);
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-ic .i {
+    width: 28px;
+    height: 28px;
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-name {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-name b {
+    font-family: var(--f-display);
+    font-size: var(--k-fs-body);
+    line-height: 1.15;
+    color: var(--ink);
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-name small {
+    font-size: var(--k-fs-micro);
+    line-height: 1.3;
+    color: var(--muted);
+}
+
+/* A partial count is not a full "Produto": neutral chip, green icon (the s60 rule). */
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .k-chip.sx-part {
+    background: var(--paper);
+    color: var(--ink);
+    border: var(--k-line) solid var(--k-tint-line);
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .k-chip.sx-part .i {
+    color: var(--ok);
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-arrow {
+    color: var(--blue);
+}
+
+/* art: a 600x600 drawing on a tint disk */
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-art svg {
+    display: block;
+    width: 640px;
+    height: 640px;
+    overflow: visible;
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-bg {
+    fill: var(--k-tint);
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-ring {
+    fill: none;
+    stroke: var(--k-tint-line);
+    stroke-width: 2;
+    stroke-dasharray: 4 12;
+    stroke-linecap: round;
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) :is(.sx-chipdot, .sx-ok) {
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-chipdot {
+    color: var(--blue);
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-chipdot circle {
+    fill: var(--paper);
+    stroke: var(--k-tint-line);
+    stroke-width: 3;
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-ok circle {
+    fill: var(--ok);
+    stroke: var(--paper);
+    stroke-width: 6;
+}
+
+:is(#s57-seguranca-dados, #s58-seguranca-ataques, #s59-seguranca-usuarios) .sx-ok path {
+    fill: none;
+    stroke: var(--on-blue);
+    stroke-width: 7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* s57 padlock */
+#s57-seguranca-dados .s57-shackle path {
+    fill: none;
+    stroke: var(--navy);
+    stroke-width: 44;
+}
+
+#s57-seguranca-dados .s57-gloss {
+    fill: var(--on-blue);
+    opacity: 0.18;
+}
+
+#s57-seguranca-dados .s57-key {
+    fill: var(--yellow);
+    transform-box: fill-box;
+    transform-origin: center;
+}

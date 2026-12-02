@@ -1,0 +1,79 @@
+/* App do ERP divider: the six community types as tiles, pinned to the bottom like the other dividers' index */
+#s50-app-erp .s50-types {
+    margin: auto 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    gap: var(--k-gap-sm);
+}
+
+#s50-app-erp .s50-type {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px 32px;
+    border-radius: var(--k-r);
+    border: var(--k-line) solid var(--k-dark-line);
+    background: var(--k-dark-card);
+}
+
+#s50-app-erp .s50-type-top {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: auto;
+}
+
+#s50-app-erp .s50-type-ic {
+    flex: none;
+    width: 64px;
+    height: 64px;
+    border-radius: var(--k-r-sm);
+    background: var(--k-dark-card);
+    color: var(--yellow);
+    display: grid;
+    place-items: center;
+}
+
+#s50-app-erp .s50-type-ic .i {
+    width: 34px;
+    height: 34px;
+}
+
+#s50-app-erp .s50-type b {
+    font-family: var(--f-display);
+    font-size: var(--k-fs-card-h);
+    font-weight: 700;
+    color: var(--on-blue);
+}
+
+#s50-app-erp .s50-type-link {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 14px;
+    border-top: var(--k-line) solid var(--k-dark-line);
+    font-size: var(--k-fs-small);
+    color: var(--on-blue);
+}
+
+#s50-app-erp .s50-type-n,
+#s50-app-erp .s50-type-q {
+    font-family: var(--f-mono);
+    font-size: var(--k-fs-micro);
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+#s50-app-erp .s50-type-n {
+    color: var(--yellow);
+}
+
+#s50-app-erp .s50-type-q {
+    color: var(--on-blue-soft);
+}

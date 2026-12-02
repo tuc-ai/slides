@@ -1,0 +1,46 @@
+            <section class="slide k" id="s14-moderacao" data-id="s14-moderacao" aria-roledescription="slide"
+                aria-label="Moderação por IA">
+                <div class="k-body">
+                    <div class="k-head">
+                        <p class="k-eyebrow" data-b="0" data-a="up">Comunicação · Moderação por inteligência artificial</p>
+                        <h2 class="k-h2" data-b="0" data-a="up">Comunidade protegida, <em>sem a equipe ler tudo</em></h2>
+                        <p class="k-lede" data-b="0" data-a="up">A inteligência artificial analisa texto, imagem, vídeo e áudio antes de publicar, e o que ela barra não chega à&nbsp;comunidade.</p>
+                    </div>
+                    <div class="k-chip-slot" data-b="2" data-a="pop" data-t="0.7"><span class="k-chip k-st-live"><svg class="i" aria-hidden="true"><use href="#i-st-live"/></svg>Produto</span></div>
+                    <div class="s14-row">
+                        <div class="s14-in">
+                            <div class="k-tile" data-b="0" data-a="up" data-t="0.15"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg><div><b>Texto</b><small>Analisado antes de publicar</small></div></div>
+                            <div class="k-tile" data-b="0" data-a="up" data-t="0.22"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg><div><b>Imagem e vídeo</b><small>Lê também o texto da imagem</small></div></div>
+                            <div class="k-tile" data-b="0" data-a="up" data-t="0.29"><svg class="i" aria-hidden="true"><use href="#i-headset"/></svg><div><b>Áudio</b><small>Transcrito e analisado</small></div></div>
+                        </div>
+                        <div class="s14-fork">
+                            <span class="s14-node s14-wait" data-b="1" data-a="pop"><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>Em análise</span>
+                            <svg class="s14-lines" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true">
+                                <path class="s14-ok-l" d="M200 0 V40 Q200 60 180 60 H120 Q100 60 100 80 V120" pathLength="1" data-b="1" data-a="draw" data-t="0.3"/>
+                                <path class="s14-no-l" d="M200 0 V40 Q200 60 220 60 H280 Q300 60 300 80 V120" pathLength="1" data-b="1" data-a="draw" data-t="0.3"/>
+                            </svg>
+                            <div class="s14-ends">
+                                <span class="s14-node s14-ok" data-b="1" data-a="up" data-t="0.6"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><b>Aprovada</b><small>publica</small></span>
+                                <span class="s14-node s14-no" data-b="1" data-a="up" data-t="0.7"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg><b>Barrada</b><small>não publica</small></span>
+                            </div>
+                        </div>
+                        <div class="s14-win" data-b="2" data-a="up" role="img" aria-label="Backoffice, Moderação, aba IA: a análise de uma publicação aprovada, com severidade e motivo">
+                            <div class="s14-bar" aria-hidden="true"><i></i><i></i><i></i><span>Backoffice · Moderação</span></div>
+                            <div class="s14-pane" aria-hidden="true">
+                                <div class="s14-h"><b>Moderação · IA</b></div>
+                                <div class="s14-badges"><span class="s14-b s14-info">A revisar</span><span class="s14-b s14-danger">Barradas</span><span class="s14-b s14-success">Aprovadas</span></div>
+                                <div class="s14-rev">
+                                    <div class="s14-rev-top"><span class="s14-ia">IA</span><b>Análise da inteligência artificial</b><span class="s14-b s14-success">Aprovada</span></div>
+                                    <dl>
+                                        <dt>Conteúdo</dt><dd>Publicação</dd>
+                                        <dt>Motivo</dt><dd>Texto e imagem sem risco.</dd>
+                                        <dt>Severidade</dt><dd>Baixa</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="k-foot"><span class="k-foot-brand">Social App</span><span><span class="k-foot-num"></span> / <span data-pages></span></span></div>
+                <!-- Notas: Fala: A comunidade ganha um filtro antes da publicação: uma IA analisa texto, imagem, vídeo e áudio. O que ela aprova vai ao ar e o que ela barra não é publicado (clique 1). Na página Moderação do backoffice, a equipe vê cada análise, com a severidade e o motivo (clique 2). Isto já está em produção. Transição: O próximo slide é "A organização e cada comunidade vendem no mesmo marketplace". Se perguntarem: Se o provedor de IA estiver fora do ar, o que acontece com a publicação, deixar passar ou bloquear, é uma configuração do ambiente; por isso não dizer que nada passa sem análise. No fluxo principal não citar fornecedor nem modelo: falar em "modelo de IA configurado"; os fornecedores aparecem no apêndice, em Canais e integrações, para a TI; os modelos são configurados por ambiente. A imagem é lida também pelo texto que traz dentro dela, e o áudio é transcrito antes da análise. Quem tenta publicar algo barrado recebe a recusa na hora; a API responde HTTP 422, código que fica fora do slide e só se cita se a TI perguntar. No backoffice, a página Moderação tem a aba IA, com os filtros A revisar, Barradas e Aprovadas; cada análise mostra o conteúdo, a severidade e o motivo (a mesma tela do apêndice, Política de conteúdo). O caso do painel é um exemplo. O detalhe da política de conteúdo está no apêndice. Fontes: São dois cliques: 1 o conteúdo fica em análise e sai aprovado ou barrado, 2 o painel do backoffice e o selo "Produto". Modelos de IA por ambiente, política 2025-07-01, timeout 12 s; estados e campos da tela Análise da IA; recusa com HTTP 422: código do produto. Sem AI_SAFETY_API_KEY a análise falha aberta, salvo com AI_SAFETY_FAIL_CLOSED (código do produto). Comportamento com o provedor fora do ar: auditoria de código de 2026-11-30. -->
+            </section>

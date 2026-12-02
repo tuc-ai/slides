@@ -1,0 +1,36 @@
+/* Shared device frames for T3a slides (s10, s11, s12) */
+/* Real mobile app look: --app-* and --k-phone-* tokens live in kit.css :root */
+
+/* s10 */
+#s83b-estrutura .c10 { display: grid; grid-template-columns: 440px 400px minmax(0, 1fr); gap: var(--k-gap); align-items: start; }
+#s83b-estrutura .tree { position: relative; height: 508px; }
+#s83b-estrutura .tree-lines { position: absolute; inset: 0; width: 440px; height: 508px; }
+#s83b-estrutura .tree-lines path { fill: none; stroke: var(--blue); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
+#s83b-estrutura .node {
+    position: absolute; box-sizing: border-box; height: 104px; display: flex; flex-direction: column; justify-content: center; gap: 4px;
+    padding: 0 20px; border: 1px solid var(--k-tint-line); border-radius: var(--k-r); background: var(--paper);
+}
+#s83b-estrutura .node b { font-family: var(--f-display); font-size: var(--k-fs-body); white-space: nowrap; }
+#s83b-estrutura .node span { font-size: var(--k-fs-small); color: var(--muted); }
+#s83b-estrutura .node.on { background: var(--k-tint); border-color: var(--blue); }
+#s83b-estrutura .n1 { top: 0; left: 0; width: 440px; }
+#s83b-estrutura .n2 { top: 140px; left: 56px; width: 384px; }
+#s83b-estrutura .n3 { top: 264px; left: 56px; width: 384px; }
+#s83b-estrutura .n4 { top: 404px; left: 112px; width: 328px; }
+#s83b-estrutura .cover {
+    display: flex; align-items: center; justify-content: center; gap: 10px; height: 88px; border: 2px dashed var(--app-border-strong);
+    border-radius: var(--app-r-lg); background: var(--app-soft); color: var(--app-muted);
+}
+#s83b-estrutura .ph .inp { border-color: var(--app-border); border-radius: var(--app-r-lg); background: var(--app-card); }
+#s83b-estrutura .seg { align-self: stretch; display: grid; grid-template-columns: 1fr 1fr; border-radius: var(--app-r-lg); padding: 3px; background: var(--app-soft); border: 1px solid var(--app-border); }
+#s83b-estrutura .seg span { display: grid; place-items: center; height: 38px; border-radius: 11px; white-space: nowrap; color: var(--app-muted); }
+#s83b-estrutura .seg .on { background: var(--app-card); color: var(--app-primary); font-weight: 600; box-shadow: var(--app-shadow); }
+#s83b-estrutura .ph .btn { margin-top: 4px; }
+#s83b-estrutura .field .lbl { white-space: nowrap; letter-spacing: .06em; }
+#s83b-estrutura .tr { grid-template-columns: minmax(0, 1fr) 150px 84px; }
+#s83b-estrutura .nm { display: flex; align-items: flex-start; gap: 8px; }
+#s83b-estrutura .nm:not(.l1):not(.l2) { flex-direction: column; gap: 2px; }
+#s83b-estrutura .nm > span:not(.sub) { display: flex; flex-direction: column; gap: 2px; }
+#s83b-estrutura .nm b, #s83b-estrutura .nm .sub { white-space: nowrap; }
+#s83b-estrutura .nm.l2 { padding-left: 30px; }
+#s83b-estrutura .ind { color: var(--muted); margin-top: 2px; }

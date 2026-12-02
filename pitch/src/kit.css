@@ -1,0 +1,1261 @@
+
+        /* === KIT v2: Social App scale on the v1 tokens (base.css). Final states live here; Motion only animates FROM hidden. === */
+        :root {
+            --k-pad-x: 128px;
+            --k-pad-top: 128px;
+            --k-pad-bottom: 160px;
+            --k-gap: 56px;
+            --k-gap-sm: 24px;
+            --k-r-sm: 12px;
+            --k-r: 20px;
+            --k-r-lg: 40px;
+            --k-shadow-window: 0 24px 48px -32px rgba(0, 45, 114, 0.45);
+            --k-shadow-card: 0 24px 60px -32px rgba(0, 45, 114, 0.35);
+            --k-shadow-mark: inset 4px 0 0 var(--blue);
+            --k-fs-micro: 20px;
+            --k-fs-entity: 40px;
+            --k-r-pill: 999px;
+            --k-line: 2px;
+            --k-fs-h1: 96px;
+            --k-fs-h2: 64px;
+            --k-fs-sub: 36px;
+            --k-fs-lede: 32px;
+            --k-fs-card-h: 34px;
+            --k-fs-body: 26px;
+            --k-fs-small: 22px;
+            --k-fs-eyebrow: 24px;
+            --k-fs-foot: 22px;
+            --k-label-w: 280px;
+            --k-tint: #EAF1F9;
+            --k-tint-line: #BCD0E8;
+            --k-ok-tint: #E6F3EC;
+            --k-warm: #FFF6D6;
+            --k-warm-line: var(--yellow);
+            --k-warm-ink: #6B4E00;
+            --k-dark-bg: var(--navy-deep);
+            --k-dark-card: rgba(255, 255, 255, 0.06);
+            --k-dark-line: var(--rule-on-dark);
+            /* app mock: whitelabel tokens from apps/thoth-app-rn theme, used only inside mocked phone screens */
+            --app-primary: #144484; --app-primary-surface: #DCE7F5; --app-soft: #F3F7FC; --app-bg: #FAFCFF; --app-card: #FFFFFF;
+            --app-border: #D6E0EE; --app-border-strong: #BFCFE3; --app-fg: #0F172A; --app-muted: #64748B;
+            --app-success: #22C55E; --app-success-strong: #15803D; --app-success-tint: rgb(34 197 94 / .14); --app-like: #F43F5E;
+            --app-shadow: 0 6px 16px -8px rgba(20, 68, 132, .12), 0 2px 6px rgba(20, 68, 132, .06);
+            --app-r-lg: 14px; --app-r-xl: 16px; --app-r-2xl: 24px;
+            /* phone frame: the one device of the deck (values of the .ph of s10 to s12). border, radius, bg and
+               shadow go on the frame, pad is the screen inset; screen-radius (radius minus the border width) is
+               for a slide that draws the screen as a child of the frame */
+            --k-phone-border: 8px solid var(--ink);
+            --k-phone-radius: 44px;
+            --k-phone-bg: var(--app-bg);
+            --k-phone-shadow: 0 24px 48px -28px rgba(0, 31, 82, .45);
+            --k-phone-pad: 22px 16px;
+            --k-phone-screen-radius: 36px;
+        }
+
+        /* --- slide shells --- */
+        .slide.k {
+            background: radial-gradient(1200px 820px at 88% 0%, var(--glow-soft), transparent 70%), var(--paper);
+            color: var(--ink);
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        .slide.k.k-dark {
+            background: radial-gradient(1100px 800px at 85% 10%, var(--glow-blue), transparent 70%), var(--k-dark-bg);
+            color: var(--on-blue);
+        }
+
+        .k-body {
+            position: absolute;
+            inset: 0;
+            padding: var(--k-pad-top) var(--k-pad-x) var(--k-pad-bottom);
+            display: flex;
+            flex-direction: column;
+            gap: var(--k-gap);
+        }
+
+        .k-head {
+            display: flex;
+            flex-direction: column;
+            gap: var(--k-gap-sm);
+            max-width: 1440px;
+        }
+
+        .k-fill {
+            flex: 1;
+            min-height: 0;
+        }
+
+        .k-cover {
+            display: grid;
+            grid-template-columns: 1fr 560px;
+            align-items: center;
+            gap: 96px;
+            padding: var(--k-pad-x);
+        }
+
+        .k-cover-card {
+            width: 560px;
+            min-height: 640px;
+            border-radius: var(--k-r-lg);
+            padding: 56px;
+            background: linear-gradient(150deg, var(--blue), var(--navy) 60%, var(--navy-deep));
+            border: var(--k-line) solid var(--k-dark-line);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            gap: var(--k-gap-sm);
+            color: var(--on-blue);
+        }
+
+        /* --- type --- */
+        .k-eyebrow {
+            font-family: var(--f-display);
+            font-size: var(--k-fs-eyebrow);
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--blue);
+        }
+
+        .k-dark .k-eyebrow {
+            color: var(--yellow);
+        }
+
+        .k-h1,
+        .k-h2 {
+            font-family: var(--f-display);
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            text-wrap: balance;
+        }
+
+        .k-h1 {
+            font-size: var(--k-fs-h1);
+            line-height: 1.05;
+        }
+
+        .k-h2 {
+            font-size: var(--k-fs-h2);
+            line-height: 1.08;
+        }
+
+        .k-h1 em,
+        .k-h2 em {
+            font-style: normal;
+            color: var(--blue);
+        }
+
+        .k-dark .k-h1 em,
+        .k-dark .k-h2 em {
+            color: var(--yellow);
+        }
+
+        .k-sub {
+            font-size: var(--k-fs-sub);
+            line-height: 1.35;
+            color: var(--on-blue-soft);
+        }
+
+        .k-lede {
+            font-size: var(--k-fs-lede);
+            line-height: 1.4;
+            color: var(--muted);
+            max-width: 1280px;
+            text-wrap: pretty;
+        }
+
+        .k-dark .k-lede {
+            color: var(--on-blue-soft);
+        }
+
+        /* --- card --- */
+        .k-card {
+            background: var(--paper);
+            border: var(--k-line) solid var(--gray);
+            border-radius: var(--k-r);
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            font-size: var(--k-fs-body);
+            line-height: 1.4;
+        }
+
+        .k-card-ic {
+            width: 64px;
+            height: 64px;
+            border-radius: 16px;
+            background: var(--k-tint);
+            color: var(--blue);
+            display: grid;
+            place-items: center;
+        }
+
+        .k-card-ic .i {
+            width: 32px;
+            height: 32px;
+        }
+
+        .k-card-h {
+            font-family: var(--f-display);
+            font-size: var(--k-fs-card-h);
+            font-weight: 700;
+            line-height: 1.15;
+            color: var(--ink);
+        }
+
+        .k-card p {
+            color: var(--muted);
+        }
+
+        .k-card-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        .k-dark .k-card {
+            background: var(--k-dark-card);
+            border-color: var(--k-dark-line);
+        }
+
+        .k-dark .k-card-h {
+            color: var(--on-blue);
+        }
+
+        .k-dark .k-card p {
+            color: var(--on-blue-soft);
+        }
+
+        /* --- grids of tiles: never one long line --- */
+        .k-grid {
+            display: grid;
+            gap: 32px;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            align-content: start;
+        }
+
+        .k-grid.k-g2 {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .k-grid.k-g4 {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+
+        .k-tile {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 28px 32px;
+            border-radius: var(--k-r);
+            border: var(--k-line) solid var(--gray);
+            background: var(--paper);
+            font-size: var(--k-fs-body);
+            line-height: 1.3;
+        }
+
+        .k-tile .i {
+            width: 32px;
+            height: 32px;
+            color: var(--blue);
+        }
+
+        .k-tile b {
+            display: block;
+            font-family: var(--f-display);
+            font-weight: 700;
+        }
+
+        .k-tile small {
+            display: block;
+            font-size: var(--k-fs-small);
+            color: var(--muted);
+        }
+
+        .k-dark .k-tile {
+            background: var(--k-dark-card);
+            border-color: var(--k-dark-line);
+        }
+
+        .k-dark .k-tile .i {
+            color: var(--yellow);
+        }
+
+        .k-dark .k-tile small {
+            color: var(--on-blue-soft);
+        }
+
+        /* --- status chips: shape + icon + color, label always visible --- */
+        .k-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            height: 44px;
+            padding: 0 18px 0 14px;
+            border-radius: var(--k-r-pill);
+            border: var(--k-line) solid transparent;
+            font-size: var(--k-fs-small);
+            font-weight: 600;
+            white-space: nowrap;
+            width: max-content;
+        }
+
+        /* Small chip for an item inside a card or list; the slide-level chip keeps the default size. */
+        .k-chip.k-chip--sm {
+            height: 32px;
+            gap: 6px;
+            padding: 0 12px 0 10px;
+            font-size: var(--k-fs-micro);
+            vertical-align: middle;
+        }
+
+        .k-chip.k-chip--sm .i {
+            width: 18px;
+            height: 18px;
+        }
+
+        .k-chip .i {
+            width: 22px;
+            height: 22px;
+        }
+
+        .k-st-live {
+            background: var(--ok);
+            color: var(--on-blue);
+        }
+
+        .k-st-rollout {
+            background: var(--k-tint);
+            border-color: var(--blue);
+            color: var(--blue);
+        }
+
+        .k-st-proposed {
+            background: transparent;
+            border-style: dashed;
+            border-color: var(--muted);
+            color: var(--muted);
+        }
+
+        .k-dark .k-st-rollout {
+            background: transparent;
+            border-color: var(--yellow);
+            color: var(--on-blue);
+        }
+
+        .k-dark .k-st-proposed {
+            border-color: var(--on-blue-soft);
+            color: var(--on-blue-soft);
+        }
+
+        /* --- slide-level status slot: top right of the slide, on the eyebrow row. Out of flow, so the head
+           under it keeps its width. It owns at most the right half of the row: past that a label wraps and
+           the audit reports it as `wrap`. --- */
+        .k-chip-slot {
+            position: absolute;
+            top: var(--k-pad-top);
+            right: var(--k-pad-x);
+            max-width: 960px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 12px;
+        }
+
+        .k-chip-label {
+            font-size: var(--k-fs-micro);
+            line-height: 1.1;
+            text-align: right;
+            color: var(--muted);
+        }
+
+        /* Each pair reads "label, chip"; a rule separates the second pair from the first. */
+        .k-chip-slot .k-chip + .k-chip-label {
+            margin-left: 16px;
+            padding-left: 16px;
+            border-left: var(--k-line) solid var(--k-tint-line);
+        }
+
+        .k-dark .k-chip-slot .k-chip + .k-chip-label {
+            border-left-color: var(--k-dark-line);
+        }
+
+        .k-dark .k-chip-label {
+            color: var(--on-blue-soft);
+        }
+
+        /* --- IA badge and panel --- */
+        .k-ia-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            height: 40px;
+            padding: 0 16px 0 12px;
+            border-radius: var(--k-r-pill);
+            background: var(--navy);
+            color: var(--on-blue);
+            font-family: var(--f-display);
+            font-size: var(--k-fs-small);
+            font-weight: 700;
+            letter-spacing: 1px;
+            width: max-content;
+        }
+
+        .k-ia-badge .i {
+            width: 22px;
+            height: 22px;
+            color: var(--yellow);
+        }
+
+        .k-ia {
+            border-radius: var(--k-r);
+            border: var(--k-line) solid var(--k-tint-line);
+            background: linear-gradient(160deg, var(--k-tint), var(--paper) 70%);
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            font-size: var(--k-fs-body);
+            line-height: 1.4;
+        }
+
+        .k-ia-head {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .k-ia-h {
+            font-family: var(--f-display);
+            font-size: var(--k-fs-card-h);
+            font-weight: 700;
+            line-height: 1.15;
+        }
+
+        .k-ia-list {
+            display: grid;
+            gap: 12px;
+        }
+
+        .k-ia-list li {
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+        }
+
+        .k-ia-list .i {
+            color: var(--blue);
+            margin-top: 4px;
+        }
+
+        .k-ia-note {
+            font-size: var(--k-fs-small);
+            color: var(--muted);
+            border-top: 1px solid var(--k-tint-line);
+            padding-top: 16px;
+        }
+
+        .k-dark .k-ia {
+            background: var(--k-dark-card);
+            border-color: var(--k-dark-line);
+        }
+
+        .k-dark .k-ia-list .i {
+            color: var(--yellow);
+        }
+
+        .k-dark .k-ia-note {
+            color: var(--on-blue-soft);
+            border-color: var(--k-dark-line);
+        }
+
+        /* --- arrow rail + layer cards (arq-apps pattern) --- */
+        .k-layers {
+            display: grid;
+            grid-template-columns: 40px 1fr;
+            gap: 32px;
+        }
+
+        .k-rail {
+            position: relative;
+            justify-self: center;
+            width: 4px;
+            border-radius: 2px;
+            background: linear-gradient(var(--k-tint-line), var(--blue));
+            transform-origin: 50% 0;
+            margin-bottom: 20px;
+        }
+
+        .k-rail::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            bottom: -20px;
+            width: 28px;
+            height: 22px;
+            transform: translateX(-50%);
+            background: var(--blue);
+            clip-path: polygon(0 0, 100% 0, 50% 100%);
+        }
+
+        .k-layer-list {
+            display: grid;
+            gap: 20px;
+        }
+
+        .k-layer {
+            display: grid;
+            grid-template-columns: var(--k-label-w) 1fr;
+            align-items: center;
+            gap: 32px;
+            padding: 24px 32px;
+            border-radius: var(--k-r);
+            border: var(--k-line) solid var(--gray);
+            background: var(--paper);
+        }
+
+        .k-layer-label {
+            font-family: var(--f-mono);
+            font-size: var(--k-fs-small);
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--muted);
+        }
+
+        .k-layer .k-grid {
+            gap: 16px;
+        }
+
+        .k-layer .k-tile {
+            padding: 16px 20px;
+            border-width: 1px;
+        }
+
+        /* --- flow cards with arrows (fluxo-dados pattern) --- */
+        .k-flow {
+            display: grid;
+            grid-auto-flow: column;
+            grid-auto-columns: minmax(0, 1fr);
+            gap: 56px;
+        }
+
+        .k-flow-card {
+            position: relative;
+            padding: 32px;
+            border-radius: var(--k-r);
+            border: var(--k-line) solid var(--gray);
+            background: var(--paper);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            font-size: var(--k-fs-small);
+            line-height: 1.4;
+            color: var(--muted);
+        }
+
+        .k-flow-card+.k-flow-card::before {
+            content: "";
+            position: absolute;
+            left: -44px;
+            top: 50%;
+            width: 32px;
+            height: 22px;
+            transform: translateY(-50%);
+            background: var(--blue);
+            clip-path: polygon(0 38%, 58% 38%, 58% 0, 100% 50%, 58% 100%, 58% 62%, 0 62%);
+        }
+
+        .k-flow-n {
+            font-family: var(--f-mono);
+            font-size: var(--k-fs-small);
+            font-weight: 600;
+            color: var(--blue);
+        }
+
+        .k-flow-card h3 {
+            font-family: var(--f-display);
+            font-size: 30px;
+            font-weight: 700;
+            line-height: 1.15;
+            color: var(--ink);
+        }
+
+        /* --- callouts --- */
+        .k-callout {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+            padding: 28px 32px;
+            border-radius: var(--k-r);
+            background: var(--k-tint);
+            border-left: 6px solid var(--blue);
+            font-size: var(--k-fs-body);
+            line-height: 1.4;
+            color: var(--ink);
+        }
+
+        .k-callout>.i {
+            width: 32px;
+            height: 32px;
+            color: var(--blue);
+            margin-top: 2px;
+        }
+
+        .k-callout-h {
+            display: block;
+            font-family: var(--f-display);
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .k-callout.k-warn {
+            background: var(--k-warm);
+            border-left-color: var(--k-warm-line);
+            color: var(--k-warm-ink);
+        }
+
+        .k-callout.k-warn>.i {
+            color: var(--k-warm-ink);
+        }
+
+        /* --- dark band with pill chips (inside a light slide) --- */
+        .k-band {
+            border-radius: var(--k-r);
+            background: radial-gradient(900px 300px at 90% 0%, var(--glow-blue), transparent 70%), var(--k-dark-bg);
+            color: var(--on-blue);
+            padding: 36px 48px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .k-band-h {
+            font-family: var(--f-display);
+            font-size: var(--k-fs-small);
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--yellow);
+        }
+
+        .k-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .k-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            height: 56px;
+            padding: 0 24px 0 20px;
+            border-radius: var(--k-r-pill);
+            border: var(--k-line) solid var(--k-dark-line);
+            background: var(--k-dark-card);
+            font-size: var(--k-fs-small);
+            font-weight: 600;
+            color: var(--on-blue);
+        }
+
+        .k-pill .i {
+            color: var(--yellow);
+        }
+
+        /* --- footer: numbers filled at runtime; div/span only, never p (edit mode) --- */
+        .k-foot {
+            position: absolute;
+            left: var(--k-pad-x);
+            right: var(--k-pad-x);
+            bottom: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-family: var(--f-mono);
+            font-size: var(--k-fs-foot);
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--muted);
+        }
+
+        .k-foot-brand {
+            color: var(--navy);
+            font-weight: 600;
+        }
+
+        .k-dark .k-foot {
+            color: var(--on-blue-soft);
+        }
+
+        .k-dark .k-foot-brand {
+            color: var(--on-blue);
+        }
+
+        /* --- logo: art lives only in sprite.html (#logo-sa-l, #logo-sa-r, #logo-sa-h, #logo-sa).
+           The static markup IS the final state; engine.js plays the entrance on .k-logo[data-play]. --- */
+        .k-logo {
+            --k-logo-mint: #32BC80;
+            --k-logo-blue: #2B79E3;
+            --k-logo-size: 96px;
+            display: inline-flex;
+            align-items: center;
+            gap: calc(var(--k-logo-size) * 0.22);
+            color: var(--navy);
+            line-height: 1;
+            vertical-align: middle;
+        }
+
+        .k-logo svg {
+            display: block;
+            width: var(--k-logo-size);
+            height: calc(var(--k-logo-size) * 0.75);
+            overflow: visible;
+        }
+
+        .k-logo use {
+            transform-box: fill-box;
+            transform-origin: 50% 50%;
+        }
+
+        .k-logo-h {
+            transform-origin: 50% 70%;
+        }
+
+        .k-logo-word {
+            font-family: var(--f-display);
+            font-weight: 800;
+            font-size: calc(var(--k-logo-size) * 0.42);
+            letter-spacing: -0.02em;
+            white-space: nowrap;
+        }
+
+        .k-logo--sm { --k-logo-size: 32px; }
+        .k-logo--lg { --k-logo-size: 240px; }
+        .k-logo--xl { --k-logo-size: 480px; }
+
+        .k-dark .k-logo,
+        .on-dark .k-logo,
+        .k-logo.on-dark {
+            --k-logo-mint: #6ADEA6;
+            --k-logo-blue: #4392F4;
+            color: var(--on-blue);
+        }
+
+        /* --- helpers --- */
+        .k-row {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 32px;
+        }
+
+        .k-split {
+            display: grid;
+            grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+            gap: var(--k-gap);
+            align-items: start;
+        }
+
+        .k-tag {
+            font-family: var(--f-mono);
+            font-size: 18px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--muted);
+        }
+
+        /* --- jump link: <a class="k-jump" href="#slide-id"> opens another slide (engine.js; a native link in
+           the PDF). It takes the look of what it wraps: font and pointer are the anchor defaults, and :where
+           keeps the reset below any class, so it can sit on the pill or tile itself. --- */
+        :where(a.k-jump) {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        a.k-jump:focus-visible {
+            outline: 3px solid currentColor;
+            outline-offset: 2px;
+        }
+
+        /* filter, not opacity: Motion holds opacity and transform on [data-b] elements */
+        @media (hover: hover) {
+            a.k-jump:hover {
+                filter: opacity(0.8);
+            }
+        }
+
+/* Security bloco layout (s90-s99): head icon, risk/control columns, wires, index strip. */
+.k .sec-head {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+/* The head carries an eyebrow: a tighter gap keeps the index strip at the body bottom. */
+.k .sec-head .k-head {
+    gap: 16px;
+}
+
+.k .sec-ic {
+    flex: none;
+    width: 88px;
+    height: 88px;
+    border-radius: var(--k-r);
+    background: var(--k-tint);
+    color: var(--blue);
+    display: grid;
+    place-items: center;
+}
+
+.k .sec-ic .i {
+    width: 44px;
+    height: 44px;
+}
+
+.k .sec-main {
+    display: grid;
+    grid-template-columns: 560px 200px 1fr;
+    height: 452px;
+}
+
+.k .sec-col {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+}
+
+.k .sec-col-h {
+    height: 32px;
+    line-height: 32px;
+    margin: 0;
+}
+
+.k .sec-col-risk .sec-col-h {
+    color: var(--k-warm-ink);
+}
+
+.k .sec-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.k .sec-risk,
+.k .sec-ctrl {
+    height: 92px;
+    padding: 0 24px;
+    border-radius: var(--k-r);
+    border: var(--k-line) solid;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.k .sec-risk {
+    background: var(--k-warm);
+    border-color: var(--k-warm-line);
+}
+
+.k .sec-ctrl {
+    background: var(--paper);
+    border-color: var(--gray);
+    justify-content: space-between;
+}
+
+.k .sec-list .sec-txt {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.k .sec-list .sec-name {
+    font-family: var(--f-display);
+    font-size: var(--k-fs-body);
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--ink);
+    white-space: nowrap;
+}
+
+.k .sec-list .sec-line {
+    font-size: var(--k-fs-small);
+    line-height: 1.35;
+    white-space: nowrap;
+}
+
+.k .sec-risk .sec-line {
+    color: var(--k-warm-ink);
+}
+
+.k .sec-ctrl .sec-line {
+    color: var(--muted);
+}
+
+.k .sec-ctrl .k-chip {
+    flex: none;
+}
+
+.k .sec-wires {
+    display: block;
+    width: 200px;
+    height: 410px;
+    margin-top: 42px;
+    overflow: visible;
+}
+
+.k .sec-wire {
+    fill: none;
+    stroke: var(--blue);
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+}
+
+.k .sec-dot {
+    fill: var(--blue);
+}
+
+.k .sec-index {
+    list-style: none;
+    margin: auto 0 0;
+    padding: 0;
+    display: flex;
+    gap: 8px;
+}
+
+.k .sec-index li {
+    flex: 1 1 auto;
+    height: 56px;
+    padding: 0 16px;
+    border-radius: var(--k-r-pill);
+    border: var(--k-line) solid var(--k-tint-line);
+    display: grid;
+    place-items: center;
+    font-size: var(--k-fs-small);
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+.k .sec-index .sec-index-on {
+    background: var(--blue);
+    border-color: var(--blue);
+    color: var(--on-blue);
+    font-weight: 600;
+}
+
+/* k-bo: backoffice UI */
+.k-bo,
+.k-bo-scope {
+    --bo-side: #F3F4F6;
+    --bo-canvas: #FFFFFF;
+    --bo-lane: #F6F7F9;
+    --bo-line: #E2E5EA;
+    --bo-ink: #1B2430;
+    --bo-muted: #5A6472;
+    --bo-faint: #8A93A0;
+    --bo-blue: #1E63C4;
+    --bo-purple: #7B3FBF;
+    --bo-green: #2E7D5B;
+    --bo-green-tint: #E3F1EA;
+    --bo-red: #C2302A;
+    --bo-red-tint: #FCEBEA;
+    --bo-amber: #E0A100;
+    --bo-amber-strong: #D97706;
+    --bo-dark: #1B2430;
+    --bo-side-w: 288px;
+    --bo-fs: var(--k-fs-micro);
+}
+.k-bo {
+    display: grid;
+    grid-template-columns: var(--bo-side-w) minmax(0, 1fr);
+    min-height: 0;
+    background: var(--bo-canvas);
+    border: var(--k-line) solid var(--bo-line);
+    border-radius: var(--k-r);
+    box-shadow: var(--k-shadow-card);
+    overflow: hidden;
+    font: 500 var(--bo-fs)/1.25 var(--f-body);
+    color: var(--bo-ink);
+    text-align: left;
+}
+.k-bo .i { width: 20px; height: 20px; flex: none; }
+
+.k-bo-side {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-height: 0;
+    padding: 18px 14px 14px;
+    background: var(--bo-side);
+    border-right: var(--k-line) solid var(--bo-line);
+}
+.k-bo-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 40px;
+    margin: 0 0 8px;
+    padding: 0 8px;
+    font: 700 22px/1 var(--f-display);
+    color: var(--navy);
+}
+.k-bo-brand .k-logo { --k-logo-size: 32px; }
+.k-bo-nav { display: flex; flex-direction: column; gap: 2px; margin: 0; padding: 0; list-style: none; }
+.k-bo-nav-item,
+.k-bo-folder,
+.k-bo-leaf,
+.k-bo-group-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 36px;
+    padding: 0 10px;
+    border-radius: 10px;
+    color: var(--bo-ink);
+    white-space: nowrap;
+}
+.k-bo-nav-item .i,
+.k-bo-folder .i,
+.k-bo-group-head .i { color: var(--bo-muted); }
+.k-bo-nav-item--on,
+.k-bo-leaf--on {
+    background: var(--bo-canvas);
+    font-weight: 700;
+    box-shadow: 0 1px 2px rgba(27, 36, 48, .12);
+}
+.k-bo-group {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 4px;
+    border-radius: 12px;
+    background: rgba(27, 36, 48, .04);
+}
+.k-bo-group-head { font-weight: 700; }
+.k-bo-group-head .k-bo-caret { margin-left: auto; transform: rotate(90deg); }
+.k-bo-tree { display: flex; flex-direction: column; gap: 2px; margin: 0; padding: 0; list-style: none; }
+.k-bo-folder,
+.k-bo-leaf { height: auto; min-height: 36px; padding-top: 6px; padding-bottom: 6px; line-height: 1.15; white-space: normal; }
+.k-bo-leaf { margin-left: 22px; padding-left: 12px; }
+.k-bo-leaf .i { color: var(--bo-blue); }
+.k-bo-count {
+    margin-left: auto;
+    min-width: 28px;
+    padding: 2px 8px;
+    border-radius: var(--k-r-pill);
+    background: rgba(27, 36, 48, .07);
+    font: 600 var(--bo-fs)/1 var(--f-body);
+    color: var(--bo-muted);
+    text-align: center;
+}
+.k-bo-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+    padding: 10px 8px 0;
+    border-top: var(--k-line) solid var(--bo-line);
+}
+.k-bo-user b { display: block; font-weight: 700; white-space: nowrap; }
+.k-bo-user small { display: block; font-size: var(--bo-fs); color: var(--bo-muted); white-space: nowrap; }
+
+.k-bo-main { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+.k-bo-top {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex: none;
+    height: 52px;
+    padding: 0 22px;
+    border-bottom: var(--k-line) solid var(--bo-line);
+}
+.k-bo-crumb { display: flex; align-items: center; gap: 8px; color: var(--bo-muted); }
+.k-bo-crumb b { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--bo-ink); }
+.k-bo-org {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+    height: 36px;
+    padding: 0 12px 0 4px;
+    border: var(--k-line) solid var(--bo-line);
+    border-radius: var(--k-r-pill);
+    font-weight: 600;
+}
+.k-bo-org i {
+    display: grid;
+    place-items: center;
+    flex: none;
+    box-sizing: border-box;
+    min-width: 36px;
+    height: 28px;
+    padding: 0 6px;
+    border-radius: 8px;
+    background: var(--navy);
+    color: var(--on-blue);
+    font: 700 var(--bo-fs)/1 var(--f-body);
+    font-style: normal;
+    letter-spacing: 0;
+}
+
+.k-bo-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: none;
+    min-width: 0;
+    padding: 14px 22px 12px;
+}
+.k-bo-back {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    color: var(--bo-muted);
+}
+.k-bo-title { font: 700 30px/1.1 var(--f-display); color: var(--bo-ink); white-space: nowrap; }
+.k-bo-key {
+    padding: 4px 8px;
+    border: var(--k-line) solid var(--bo-line);
+    border-radius: 8px;
+    font: 600 var(--bo-fs)/1 var(--f-mono);
+    color: var(--bo-muted);
+}
+.k-bo-meta { color: var(--bo-muted); white-space: nowrap; }
+.k-bo-late { color: var(--bo-red); font-weight: 600; }
+.k-bo-tools { display: flex; align-items: center; gap: 6px; margin-left: auto; flex: none; }
+.k-bo-tool {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border: var(--k-line) solid var(--bo-line);
+    border-radius: 50%;
+    background: var(--bo-canvas);
+    color: var(--bo-ink);
+}
+.k-bo-tool--add { border-color: var(--bo-green); background: var(--bo-green); color: #FFFFFF; }
+.k-bo-seg {
+    display: flex;
+    padding: 3px;
+    border: var(--k-line) solid var(--bo-line);
+    border-radius: var(--k-r-pill);
+}
+.k-bo-seg > span { display: grid; place-items: center; width: 40px; height: 32px; border-radius: var(--k-r-pill); color: var(--bo-muted); }
+.k-bo-seg > .on { background: var(--bo-dark); color: #FFFFFF; }
+
+.k-bo-board {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: repeat(var(--bo-cols, 5), minmax(0, 1fr));
+    gap: 12px;
+    padding: 0 22px 18px;
+}
+.k-bo-col {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+    min-height: 0;
+    padding: 8px;
+    border-radius: 14px;
+    background: var(--bo-lane);
+}
+.k-bo-col-head { display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 4px; font-weight: 700; white-space: nowrap; }
+.k-bo-col-head > span { overflow: hidden; text-overflow: ellipsis; }
+.k-bo-glyph { color: var(--bo-faint); }
+.k-bo-glyph--blue { color: var(--bo-blue); }
+.k-bo-glyph--purple { color: var(--bo-purple); }
+.k-bo-glyph--done { color: var(--bo-green); }
+.k-bo-glyph--hold { color: var(--k-warm-ink); }
+.k-bo-sla { display: inline-flex; gap: 3px; margin-left: auto; }
+.k-bo-sla i { width: 8px; height: 8px; border-radius: 50%; background: var(--bo-line); }
+.k-bo-sla .ok { background: var(--bo-green); }
+.k-bo-sla .warn { background: var(--bo-amber); }
+.k-bo-sla .bad { background: var(--bo-red); }
+.k-bo-pill {
+    min-width: 28px;
+    padding: 2px 8px;
+    border-radius: 8px;
+    background: var(--bo-canvas);
+    border: var(--k-line) solid var(--bo-line);
+    font: 600 var(--bo-fs)/1 var(--f-body);
+    color: var(--bo-muted);
+    text-align: center;
+}
+
+.k-bo-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: none;
+    padding: 10px 12px;
+    border: var(--k-line) solid var(--bo-line);
+    border-radius: 12px;
+    background: var(--bo-canvas);
+    box-shadow: 0 1px 2px rgba(27, 36, 48, .06);
+}
+.k-bo-card-key { display: flex; align-items: center; gap: 6px; font: 600 var(--bo-fs)/1 var(--f-mono); color: var(--bo-muted); }
+.k-bo-more { margin-left: auto; color: var(--bo-faint); }
+.k-bo-prio { color: var(--bo-red); }
+.k-bo-prio--amber { color: var(--bo-amber-strong); }
+.k-bo-card-title,
+.k-bo-card-desc { margin: 0; overflow-wrap: anywhere; }
+.k-bo-card-title { font-weight: 700; color: var(--bo-ink); }
+.k-bo-card-desc { color: var(--bo-muted); }
+.k-bo-card-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-height: 30px; }
+.k-bo-card-foot .k-bo-end { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; }
+.k-bo-tag {
+    display: inline-flex;
+    align-items: center;
+    height: 28px;
+    padding: 0 8px;
+    border: var(--k-line) solid var(--bo-line);
+    border-radius: 8px;
+    font: 600 var(--bo-fs)/1 var(--f-body);
+    color: var(--bo-muted);
+}
+.k-bo-tag--hot { border-color: var(--bo-red); color: var(--bo-red); }
+.k-bo-tag--cold { border-color: var(--bo-blue); color: var(--bo-blue); }
+.k-bo-tag--vip { border-color: var(--bo-purple); color: var(--bo-purple); }
+.k-bo-date {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    height: 28px;
+    padding: 0 8px;
+    border-radius: 8px;
+    background: var(--bo-lane);
+    font: 600 var(--bo-fs)/1 var(--f-body);
+    color: var(--bo-muted);
+}
+.k-bo-date--late { background: var(--bo-red-tint); color: var(--bo-red); }
+.k-bo-comments { display: inline-flex; align-items: center; gap: 4px; color: var(--bo-muted); }
+.k-bo-avatar {
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    flex: none;
+    border-radius: 50%;
+    background: var(--bo-green-tint);
+    color: var(--bo-green);
+    font: 700 var(--bo-fs)/1 var(--f-body);
+}
+.k-bo-avatar--lg { width: 36px; height: 36px; }
+.k-bo-avatar--empty { background: transparent; border: var(--k-line) dashed var(--bo-faint); }
+.k-bo-drop { flex: 1; min-height: 48px; border: var(--k-line) dashed var(--bo-line); border-radius: 12px; }
+.k-bo-card--lift { border-color: var(--bo-blue); box-shadow: 0 14px 30px -18px rgba(0, 45, 114, .55); z-index: 2; }

@@ -1,0 +1,57 @@
+<section class="slide k" id="s52-paineis" data-id="s52-paineis" aria-roledescription="slide" aria-label="Painéis para a direção">
+    <div class="k-body">
+        <div class="k-head">
+            <p class="k-eyebrow" data-b="0" data-a="up">Para a direção · Painéis</p>
+            <h2 class="k-h2" data-b="0" data-a="up">A marca inteira à vista, <em>sem pedir relatório</em></h2>
+            <p class="k-lede" data-b="0" data-a="up">Cada módulo tem o seu painel no backoffice, com os números de todas as unidades da marca (dados de&nbsp;exemplo).</p>
+        </div>
+        <div class="k-chip-slot" data-b="0" data-a="pop" data-t="1.4"><span class="k-chip k-st-live"><svg class="i" aria-hidden="true"><use href="#i-st-live"/></svg>Produto</span></div>
+        <div class="p52-grid">
+            <div class="p52-win" data-b="0" data-a="up" data-t="0.3" role="img" aria-label="Painel da Comunidade: 14 comunidades, 486 participantes, 62 posts publicados, 3 aguardando revisão e 7 eventos agendados">
+                <div class="p52-bar" aria-hidden="true"><i></i><i></i><i></i><span>Backoffice · Comunicação</span></div>
+                <div class="p52-body" aria-hidden="true">
+                    <p class="p52-h"><svg class="i"><use href="#i-messages-square"/></svg>Painel</p>
+                    <ul class="p52-kpis">
+                        <li><span>Comunidades</span><b>14</b></li>
+                        <li><span>Participantes</span><b>486</b></li>
+                        <li><span>Posts publicados</span><b>62</b></li>
+                        <li><span>Aguardando revisão</span><b class="p52-warn">3</b></li>
+                        <li><span>Eventos agendados</span><b>7</b></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="p52-win" data-b="0" data-a="up" data-t="0.45" role="img" aria-label="Painel do CRM: 1.120 membros, 14 em análise, 6 com documentos pendentes, 540 titulares e 580 dependentes">
+                <div class="p52-bar" aria-hidden="true"><i></i><i></i><i></i><span>Backoffice · CRM</span></div>
+                <div class="p52-body" aria-hidden="true">
+                    <p class="p52-h"><svg class="i"><use href="#i-users-round"/></svg>Painel</p>
+                    <ul class="p52-kpis">
+                        <li><span>Membros</span><b>1.120</b></li>
+                        <li><span>Em análise</span><b class="p52-warn">14</b></li>
+                        <li><span>Documentos pendentes</span><b class="p52-warn">6</b></li>
+                        <li><span>Titulares</span><b>540</b></li>
+                        <li><span>Dependentes</span><b>580</b></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="p52-win" data-b="0" data-a="up" data-t="0.6" role="img" aria-label="Pontos de atenção dos boards: 46 de 50 resolvidos no prazo, 2 atrasados agora, 3 vencendo agora e a carga de cards abertos por responsável">
+                <div class="p52-bar" aria-hidden="true"><i></i><i></i><i></i><span>Backoffice · Boards</span></div>
+                <div class="p52-body" aria-hidden="true">
+                    <p class="p52-h"><svg class="i"><use href="#i-kanban"/></svg>Pontos de atenção</p>
+                    <ul class="p52-kpis">
+                        <li><span>Resolvidos no prazo</span><b>46 de 50</b></li>
+                        <li><span>Atrasados agora</span><b class="p52-bad">2</b></li>
+                        <li><span>Vencendo agora</span><b class="p52-warn">3</b></li>
+                    </ul>
+                    <p class="p52-sub">Carga por responsável</p>
+                    <ul class="p52-load">
+                        <li><span>Mariana Alves</span><i style="--w: 100%"></i><b>7</b></li>
+                        <li><span>Rodrigo Farias</span><i style="--w: 72%"></i><b>5</b></li>
+                        <li><span>Thiago Nunes</span><i style="--w: 58%"></i><b>4</b></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="k-foot"><span class="k-foot-brand">Social App</span><span><span class="k-foot-num"></span> / <span data-pages></span></span></div>
+    <!-- Notas: Fala: Para a direção, o Social App não é só operação: cada módulo tem um painel no backoffice com os números da marca inteira, somando todas as unidades. Na Comunidade, quantas comunidades e participantes existem e o que espera moderação; no CRM, os vínculos, quem está em análise e quem ainda deve documento; nos boards, o que está atrasado, o que vence agora e quanto cada pessoa da equipe carrega. Ninguém precisa montar relatório para saber como a operação está. Transição: O próximo slide é "Seus dados trancados". Se perguntarem: No painel real a contagem de membros se chama "Vínculos" (titulares mais dependentes). Os painéis leem a marca ativa; a visão somando todas as marcas existe só para a equipe da plataforma. Os números do slide são de demonstração. O painel do Helpdesk conta os pedidos da central de suporte do app, por isso o slide mostra os pontos de atenção dos boards, que é onde ficam os chamados com SLA. Também há gráficos sob medida (Insights) para montar consultas sobre os dados do CRM. Fontes: Painel da Comunidade, apps/backoffice-web-next/src/app/(private)/social/page.tsx (bloco CommunityKpis) e API backoffice/metrics/social/overview (apps/thoth-api-nest/src/modules/metrics/surfaces/get-social-overview.metrics.exec.surface.ts); Painel do CRM, apps/backoffice-web-next/src/app/(private)/crm/page.tsx (bloco MembersKpis) e API backoffice/metrics/crm/overview; Pontos de atenção, apps/backoffice-web-next/src/app/(private)/crm/dashboards/attention e API backoffice/metrics/crm/attention; textos em apps/backoffice-web-next/src/shared/i18n/locales/pt-BR/dashboard.json (apps.social.kpis, apps.crm.kpis, flow.sla, flow.attention.load). Escopo "Label {{name}}" e "Todas as labels" em header.scopeWhitelabel e header.scopeGlobal. Conferido no código em 2026-11-30. -->
+</section>

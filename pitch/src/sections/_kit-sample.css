@@ -1,0 +1,8 @@
+/* _kit-sample: demo-only layout for the logo and icon sample slides */
+.kx-logo { align-items: center; justify-content: center; gap: 64px; }
+.kx-logo-row { display: flex; align-items: center; gap: 72px; flex-wrap: wrap; }
+.kx-paper { margin-top: 32px; }
+.kx-icons { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(8, 1fr); gap: 18px 24px; }
+.kx-ic { display: flex; align-items: center; gap: 12px; color: var(--navy); }
+.kx-ic .i { width: 32px; height: 32px; flex: none; color: var(--blue); }
+.kx-ic code { font-family: var(--f-mono); font-size: 15px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

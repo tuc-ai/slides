@@ -1,0 +1,53 @@
+/* Layout is shared with s57 and s59 (s57-seguranca-dados.css). This file holds the vest only. */
+#s58-seguranca-ataques .s58-dome {
+    fill: none;
+    stroke: var(--blue);
+    stroke-width: 5;
+    stroke-dasharray: 2 14;
+    stroke-linecap: round;
+}
+
+#s58-seguranca-ataques .s58-strap {
+    fill: none;
+    stroke: var(--blue);
+    stroke-width: 18;
+    stroke-linecap: round;
+}
+
+#s58-seguranca-ataques .s58-zip {
+    fill: var(--navy-deep);
+}
+
+#s58-seguranca-ataques .s58-plate {
+    fill: none;
+    stroke: var(--on-blue);
+    stroke-opacity: 0.22;
+    stroke-width: 3;
+    stroke-dasharray: 10 8;
+}
+
+#s58-seguranca-ataques .s58-badge {
+    fill: var(--yellow);
+}
+
+#s58-seguranca-ataques .s58-badge-ic {
+    color: var(--navy);
+}
+
+#s58-seguranca-ataques .s58-hit {
+    fill: none;
+    stroke: var(--alert);
+    stroke-width: 6;
+    stroke-linecap: round;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+}
+
+#s58-seguranca-ataques .s58-spark {
+    fill: none;
+    stroke: var(--yellow);
+    stroke-width: 5;
+    stroke-linecap: round;
+    transform-box: fill-box;
+    transform-origin: center;
+}

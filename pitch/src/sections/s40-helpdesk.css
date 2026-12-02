@@ -1,0 +1,14 @@
+#s40-helpdesk .k-body { gap: 24px; }
+#s40-helpdesk .s40-win { --bo-cols: 4; flex: 1; min-height: 0; }
+#s40-helpdesk .s40-move { position: relative; z-index: 2; }
+#s40-helpdesk .s40-ai {
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font: 500 var(--k-fs-small)/1.2 var(--f-body);
+    color: var(--ink);
+}
+#s40-helpdesk .s40-ai > .i { width: 28px; height: 28px; color: var(--blue); }
+
+#s40-helpdesk .s40-more { margin: 4px 0 0; text-align: center; font-size: var(--bo-fs); color: var(--bo-muted); }

@@ -1,0 +1,252 @@
+#s89-integracoes .s50-stage {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 1060px 1fr;
+    gap: var(--k-gap);
+    align-items: center;
+}
+
+#s89-integracoes .s50-hub {
+    position: relative;
+    width: 1060px;
+    height: 540px;
+}
+
+#s89-integracoes .s50-wires {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+#s89-integracoes .s50-wires path {
+    fill: none;
+    stroke: var(--blue);
+    stroke-width: 4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+}
+
+#s89-integracoes .s50-member {
+    position: absolute;
+    left: 330px;
+    top: 180px;
+    width: 400px;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 14px;
+    padding: 0 24px;
+    background: var(--paper);
+    border: 3px solid var(--blue);
+    border-radius: var(--k-r);
+    box-shadow: 0 18px 40px -24px var(--navy);
+}
+
+#s89-integracoes .s50-who {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+#s89-integracoes .s50-avatar {
+    flex: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--blue);
+    color: var(--on-blue);
+    font-family: var(--f-display);
+    font-size: var(--k-fs-small);
+    font-weight: 800;
+}
+
+#s89-integracoes .s50-member h3 {
+    font-family: var(--f-display);
+    font-size: var(--k-fs-card-h);
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--navy);
+    white-space: nowrap;
+}
+
+#s89-integracoes .s50-role {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 4px;
+    font-size: var(--k-fs-small);
+    font-weight: 600;
+    color: var(--blue);
+}
+
+#s89-integracoes .s50-role .i {
+    width: 22px;
+    height: 22px;
+}
+
+#s89-integracoes .s50-member p {
+    font-size: var(--k-fs-small);
+    color: var(--muted);
+}
+
+/* room for a two-line description; content starts at the top so the four nodes line up */
+#s89-integracoes .s50-node {
+    position: absolute;
+    width: 320px;
+    height: 190px;
+    display: flex;
+    flex-direction: column;
+    padding: 19px 22px 0;
+    background: var(--k-tint);
+    border: var(--k-line) solid var(--k-tint-line);
+    border-radius: var(--k-r);
+}
+
+#s89-integracoes .s50-node--tl { left: 0; top: 0; }
+#s89-integracoes .s50-node--tr { right: 0; top: 0; }
+#s89-integracoes .s50-node--bl { left: 0; bottom: 0; }
+#s89-integracoes .s50-node--br { right: 0; bottom: 0; }
+
+#s89-integracoes .s50-node-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+#s89-integracoes .s50-ic {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--paper);
+    color: var(--blue);
+}
+
+#s89-integracoes .s50-ic .i {
+    width: 26px;
+    height: 26px;
+}
+
+#s89-integracoes .s50-node h3 {
+    font-family: var(--f-display);
+    font-size: var(--k-fs-card-h);
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--navy);
+}
+
+#s89-integracoes .s50-node p {
+    margin-top: 4px;
+    font-size: var(--k-fs-small);
+    color: var(--ink);
+    text-wrap: balance;
+}
+
+#s89-integracoes .s50-contract {
+    display: flex;
+    flex-direction: column;
+    gap: var(--k-gap-sm);
+    padding-left: var(--k-gap);
+    border-left: var(--k-line) solid var(--k-tint-line);
+}
+
+#s89-integracoes .s50-cap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 16px;
+}
+
+#s89-integracoes .s50-cap h3 {
+    font-family: var(--f-display);
+    font-size: var(--k-fs-card-h);
+    font-weight: 800;
+    color: var(--navy);
+}
+
+#s89-integracoes .s50-pipe {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#s89-integracoes .s50-pipe > li {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 20px;
+    background: var(--paper-2);
+    border-radius: var(--k-r);
+}
+
+#s89-integracoes .s50-pipe > li + li::before {
+    content: "";
+    position: absolute;
+    left: 32px;
+    top: -12px;
+    width: var(--k-line);
+    height: 12px;
+    background: var(--blue);
+}
+
+#s89-integracoes .s50-pipe .i {
+    flex: none;
+    width: 26px;
+    height: 26px;
+    color: var(--blue);
+}
+
+#s89-integracoes .s50-pipe b {
+    display: block;
+    font-size: var(--k-fs-body);
+    font-weight: 700;
+    color: var(--navy);
+}
+
+#s89-integracoes .s50-pipe small {
+    display: block;
+    font-size: var(--k-fs-small);
+    color: var(--muted);
+}
+
+#s89-integracoes .s50-pipe-pair {
+    flex-wrap: wrap;
+    gap: 8px 28px;
+}
+
+#s89-integracoes .s50-pipe-pair span {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: var(--k-fs-body);
+    font-weight: 700;
+    color: var(--navy);
+}
+
+#s89-integracoes .s50-pipe-pair small {
+    flex-basis: 100%;
+    text-wrap: pretty;
+}
+
+#s89-integracoes .s50-links {
+    font-size: var(--k-fs-small);
+    line-height: 1.4;
+    color: var(--muted);
+    text-wrap: pretty;
+}
+
+#s89-integracoes .s50-links b {
+    color: var(--navy);
+}

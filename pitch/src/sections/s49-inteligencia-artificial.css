@@ -1,0 +1,145 @@
+#s49-inteligencia-artificial .s49-main {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 480px minmax(0, 1fr);
+    gap: 64px;
+    align-items: center;
+}
+
+/* hub: the intelligence at the center, one node per product use */
+#s49-inteligencia-artificial .s49-hub svg {
+    display: block;
+    width: 480px;
+    height: 480px;
+    overflow: visible;
+}
+
+#s49-inteligencia-artificial .s49-ring {
+    fill: none;
+    stroke: var(--rule-on-dark);
+    stroke-width: 2;
+}
+
+#s49-inteligencia-artificial .s49-ring--in {
+    stroke-dasharray: 4 10;
+}
+
+#s49-inteligencia-artificial .s49-spoke {
+    fill: none;
+    stroke: var(--yellow);
+    stroke-opacity: 0.6;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+}
+
+#s49-inteligencia-artificial .s49-node,
+#s49-inteligencia-artificial .s49-core {
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+#s49-inteligencia-artificial .s49-node {
+    color: var(--on-blue);
+}
+
+#s49-inteligencia-artificial .s49-node circle {
+    fill: var(--navy);
+    stroke: var(--rule-on-dark);
+    stroke-width: 2;
+}
+
+#s49-inteligencia-artificial .s49-core circle {
+    fill: var(--navy);
+    stroke: var(--yellow);
+    stroke-width: 3;
+}
+
+#s49-inteligencia-artificial .s49-star {
+    fill: var(--yellow);
+}
+
+/* one row per use: icon, product + use, status chip, jump to the detail slide */
+#s49-inteligencia-artificial .s49-rows {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    min-width: 0;
+}
+
+#s49-inteligencia-artificial .s49-row {
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr) 216px 48px;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 0;
+    border-top: 1px solid var(--rule-on-dark);
+}
+
+#s49-inteligencia-artificial .s49-row:last-child {
+    border-bottom: 1px solid var(--rule-on-dark);
+}
+
+#s49-inteligencia-artificial .s49-ic {
+    width: 52px;
+    height: 52px;
+    border-radius: var(--k-r-sm);
+    display: grid;
+    place-items: center;
+    background: var(--k-dark-card);
+    color: var(--yellow);
+}
+
+#s49-inteligencia-artificial .s49-ic .i {
+    width: 26px;
+    height: 26px;
+}
+
+#s49-inteligencia-artificial .s49-txt {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+#s49-inteligencia-artificial .s49-txt small {
+    font-family: var(--f-mono);
+    font-size: var(--k-fs-micro);
+    line-height: 1.15;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--on-blue-soft);
+}
+
+#s49-inteligencia-artificial .s49-txt b {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--on-blue);
+}
+
+#s49-inteligencia-artificial .s49-row .k-chip {
+    justify-self: end;
+}
+
+#s49-inteligencia-artificial .s49-go {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    border: var(--k-line) solid var(--rule-on-dark);
+    color: var(--yellow);
+}
+
+#s49-inteligencia-artificial .s49-go--none {
+    border-color: transparent;
+}
+
+#s49-inteligencia-artificial .s49-go .i {
+    width: 22px;
+    height: 22px;
+}

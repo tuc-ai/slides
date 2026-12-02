@@ -1,0 +1,197 @@
+#s80b-porque .s80b-main {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+#s80b-porque .s80b-grid {
+    flex: 1;
+    min-height: 0;
+    align-content: stretch;
+}
+
+#s80b-porque .k-card {
+    padding: 24px 28px;
+    gap: 10px;
+}
+
+/* art: the three s03 drawings, smaller and in their solved state */
+#s80b-porque .s80b-art {
+    height: 96px;
+    border-radius: var(--k-r);
+    background: var(--k-tint);
+    color: var(--blue);
+    display: grid;
+    place-items: center;
+}
+
+#s80b-porque .s80b-glyph {
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+#s80b-porque .s80b-id {
+    position: relative;
+    width: 64px;
+    height: 64px;
+    display: grid;
+    place-items: center;
+    border-radius: 16px;
+    background: var(--paper);
+    border: var(--k-line) solid var(--k-tint-line);
+}
+
+#s80b-porque .s80b-id .i {
+    width: 38px;
+    height: 38px;
+}
+
+/* the two extra records of s03, now only an outline */
+#s80b-porque .s80b-id--l,
+#s80b-porque .s80b-id--r {
+    position: absolute;
+    left: 0;
+    top: 0;
+    background: none;
+    border-style: dashed;
+}
+
+#s80b-porque .s80b-id--l {
+    transform: translate(-42px, 4px) rotate(-9deg);
+}
+
+#s80b-porque .s80b-id--r {
+    transform: translate(42px, 6px) rotate(12deg);
+}
+
+#s80b-porque .s80b-gear {
+    width: 72px;
+    height: 72px;
+}
+
+#s80b-porque .s80b-ok {
+    position: absolute;
+    right: -20px;
+    bottom: -8px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--paper);
+    border: var(--k-line) solid var(--ok);
+    color: var(--ok);
+    display: grid;
+    place-items: center;
+}
+
+#s80b-porque .s80b-ok .i {
+    width: 22px;
+    height: 22px;
+    stroke-width: 3;
+}
+
+#s80b-porque .s80b-omni {
+    width: 288px;
+    height: 63px;
+    overflow: visible;
+}
+
+#s80b-porque .s80b-node rect {
+    fill: var(--paper);
+    stroke: var(--k-tint-line);
+    stroke-width: 2;
+}
+
+#s80b-porque .s80b-stroke {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+#s80b-porque .s80b-link {
+    fill: none;
+    stroke: var(--blue);
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+}
+
+#s80b-porque .s80b-okc {
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+#s80b-porque .s80b-okc circle {
+    fill: var(--paper);
+    stroke: var(--ok);
+    stroke-width: 2;
+}
+
+#s80b-porque .s80b-okc path {
+    fill: none;
+    stroke: var(--ok);
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* antes: quiet and past. agora: the strong line */
+#s80b-porque .s80b-was {
+    font-size: var(--k-fs-micro);
+    line-height: 1.4;
+    color: var(--muted);
+}
+
+#s80b-porque .s80b-now {
+    font-size: var(--k-fs-body);
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--ink);
+    text-wrap: pretty;
+}
+
+#s80b-porque .s80b-was span,
+#s80b-porque .s80b-now span {
+    margin-right: 8px;
+    font-family: var(--f-mono);
+    font-size: var(--k-fs-micro);
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+#s80b-porque .s80b-now span {
+    color: var(--blue);
+}
+
+#s80b-porque .k-band {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+    padding: 28px 40px;
+}
+
+#s80b-porque .k-band-h {
+    max-width: 400px;
+    text-wrap: balance;
+}
+
+#s80b-porque .k-pills {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    gap: 12px 16px;
+}
+
+#s80b-porque .k-pill {
+    height: 48px;
+}
+
+/* The lede costs one row: the grid keeps its natural height so the cards never slide under the band. */
+#s80b-porque .s80b-grid { flex: none; }
+#s80b-porque .k-body { gap: 32px; }

@@ -1,0 +1,156 @@
+#s01-capa .cp-grid {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 880px;
+    gap: 64px;
+    align-items: center;
+}
+
+#s01-capa .cp-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--k-gap-sm);
+}
+
+#s01-capa .k-logo {
+    --k-logo-size: 136px;
+    margin-bottom: var(--k-gap-sm);
+}
+
+#s01-capa .cp-h {
+    font-family: var(--f-display);
+    font-size: calc(var(--k-fs-h1) * 0.9);
+    font-weight: 800;
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    color: var(--on-blue);
+}
+
+#s01-capa .cp-h em {
+    font-style: normal;
+    white-space: nowrap;
+    color: var(--yellow);
+}
+
+#s01-capa .k-sub {
+    max-width: 680px;
+    text-wrap: pretty;
+}
+
+#s01-capa .cp-key {
+    margin-top: var(--k-gap-sm);
+    font-size: var(--k-fs-small);
+    font-weight: 600;
+    color: var(--yellow);
+    white-space: nowrap;
+}
+
+#s01-capa .cp-key .cp-bo {
+    color: var(--on-blue-soft);
+}
+
+#s01-capa .cp-map {
+    width: 880px;
+    height: 792px;
+    overflow: visible;
+    font-family: var(--f-display);
+}
+
+#s01-capa .cp-lines path {
+    fill: none;
+    stroke: var(--on-blue-soft);
+    stroke-opacity: 0.4;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+}
+
+#s01-capa .cp-hulls rect {
+    fill: none;
+    stroke: var(--yellow);
+    stroke-width: 2;
+    stroke-dasharray: 8 8;
+}
+
+#s01-capa .cp-hulls rect.cp-bo {
+    stroke: var(--on-blue-soft);
+    stroke-opacity: 0.7;
+}
+
+#s01-capa .cp-hl {
+    font-size: var(--k-fs-micro);
+    font-weight: 600;
+    fill: var(--yellow);
+}
+
+#s01-capa .cp-hl.cp-bo {
+    fill: var(--on-blue-soft);
+}
+
+#s01-capa .cp-end {
+    text-anchor: end;
+}
+
+#s01-capa .cp-sectors text {
+    font-family: var(--f-mono);
+    font-size: var(--k-fs-micro);
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    fill: var(--on-blue-soft);
+}
+
+#s01-capa .cp-hub circle {
+    fill: var(--blue);
+    stroke: var(--yellow);
+    stroke-width: 3;
+}
+
+#s01-capa .cp-hub text {
+    font-size: 26px;
+    font-weight: 800;
+    fill: var(--on-blue);
+    text-anchor: middle;
+    dominant-baseline: central;
+}
+
+#s01-capa .cp-hub,
+#s01-capa .nd {
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+#s01-capa .nd rect {
+    fill: var(--navy);
+    stroke: var(--rule-on-dark);
+    stroke-width: 2;
+}
+
+#s01-capa .nd text {
+    text-anchor: middle;
+    dominant-baseline: central;
+}
+
+#s01-capa .cp-n {
+    font-size: 24px;
+    font-weight: 700;
+    fill: var(--on-blue);
+}
+
+#s01-capa .cp-y {
+    font-family: var(--f-mono);
+    font-size: var(--k-fs-micro);
+    fill: var(--on-blue-soft);
+}
+
+#s01-capa .nd-pr rect {
+    fill: var(--k-dark-bg);
+}
+
+#s01-capa .nd-pr .cp-n {
+    font-size: 22px;
+}

@@ -1,0 +1,1 @@
+- [Deck editorial direction](project_deck-editorial-direction.md) — serif/mono editorial opening, yellow-only accent, light-only, #cover scoping, concurrent edits, s21 bento (no lines)

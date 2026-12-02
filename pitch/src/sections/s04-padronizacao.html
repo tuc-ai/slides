@@ -1,0 +1,72 @@
+<section class="slide k" id="s04-padronizacao" data-id="s04-padronizacao" aria-roledescription="slide"
+    aria-label="Padronização do cadastro">
+    <div class="k-body">
+        <div class="k-head">
+            <p class="k-eyebrow" data-b="0" data-a="up">Padronização</p>
+            <h2 class="k-h2" data-b="0" data-a="up">Três cadastros viram <em>um membro só</em></h2>
+            <p class="k-lede" data-b="0" data-a="up">Ana usa três unidades, e cada uma tem o seu cadastro.</p>
+        </div>
+        <div class="s04-stage">
+            <div class="s04-before">
+                <p class="s04-cap">Antes: 3 bases, 3 formatos</p>
+                <div class="s04-rec" style="--r:-2.5deg;--x:-18px">
+                    <div class="s04-rec-h"><strong>Unidade Centro</strong><span>curso</span></div>
+                    <dl>
+                        <dt>NOME_ALUNO</dt><dd>ANA SOUZA</dd>
+                        <dt>DT_NASC</dt><dd>1998-03-14</dd>
+                        <dt>FONE</dt><dd>(11) 90000-1234</dd>
+                    </dl>
+                </div>
+                <div class="s04-rec" style="--r:2deg;--x:26px">
+                    <div class="s04-rec-h"><strong>Unidade Norte</strong><span>academia</span><em class="s04-flag">telefone em conflito</em></div>
+                    <dl>
+                        <dt>Cliente</dt><dd>Ana P. Souza</dd>
+                        <dt>Nascimento</dt><dd>14/03/98</dd>
+                        <dt>Celular</dt><dd class="s04-bad">11 98888-0000</dd>
+                    </dl>
+                </div>
+                <div class="s04-rec s04-rec--dup" style="--r:-1.5deg;--x:-8px">
+                    <div class="s04-rec-h"><strong>Unidade Sul</strong><span>teatro</span><em class="s04-flag">cadastro duplicado</em></div>
+                    <dl>
+                        <dt>Nome</dt><dd>Souza, Ana</dd>
+                        <dt>Nome</dt><dd class="s04-bad">Ana Souza</dd>
+                        <dt>Data nasc.</dt><dd>14.3.1998</dd>
+                    </dl>
+                </div>
+            </div>
+            <div class="s04-mark" aria-hidden="true">
+                <svg viewBox="0 0 140 64" aria-hidden="true">
+                    <path pathLength="1" d="M8 32H128M108 12l20 20-20 20" data-b="0" data-a="draw" data-t="1.9" data-d="0.5" />
+                </svg>
+            </div>
+            <div class="s04-after">
+                <p class="s04-cap s04-cap--ok">Depois: 1 cadastro de membro</p>
+                <article class="s04-member" data-b="0" data-a="scale" data-t="2.25">
+                    <div class="s04-who">
+                        <span class="s04-avatar" aria-hidden="true">AS</span>
+                        <div class="s04-name">
+                            <h3>Ana Paula Souza</h3>
+                            <span class="s04-role"><svg class="i" aria-hidden="true"><use href="#i-user-round" /></svg>Titular</span>
+                        </div>
+                        <span class="k-logo s04-logo" role="img" aria-label="Social App" data-play><svg viewBox="0 0 64 48" aria-hidden="true"><use class="k-logo-l" href="#logo-sa-l" /><use class="k-logo-r" href="#logo-sa-r" /><use class="k-logo-h" href="#logo-sa-h" /></svg><span class="k-logo-word" aria-hidden="true">Social App</span></span>
+                    </div>
+                    <dl class="s04-fields">
+                        <div><dt>Nome completo</dt><dd>Ana Paula Souza</dd></div>
+                        <div><dt>Nascimento</dt><dd>14/03/1998</dd></div>
+                        <div><dt>Celular</dt><dd>(11) 90000-1234</dd></div>
+                    </dl>
+                    <div class="s04-houses">
+                        <p>Unidades que usa</p>
+                        <ul>
+                            <li data-b="0" data-a="pop" data-t="2.6"><svg class="i" aria-hidden="true"><use href="#i-cap" /></svg>Centro · curso</li>
+                            <li data-b="0" data-a="pop" data-t="2.7"><svg class="i" aria-hidden="true"><use href="#i-dumbbell" /></svg>Norte · academia</li>
+                            <li data-b="0" data-a="pop" data-t="2.8"><svg class="i" aria-hidden="true"><use href="#i-v1-ticket" /></svg>Sul · teatro</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </div>
+    <div class="k-foot"><span class="k-foot-brand">Social App</span><span><span class="k-foot-num"></span> / <span data-pages></span></span></div>
+    <!-- Notas: Fala: Com o Social App, a Ana passa a ser um membro só em todas as unidades. Hoje ela faz curso em uma unidade, academia em outra e teatro em uma terceira, e existe três vezes: cada cadastro de um jeito, com um telefone que não bate e um registro repetido. Com um cadastro único, a equipe para de conferir à mão e a Ana para de repetir os dados. Transição: O próximo slide é "Uma plataforma em vez de quatro". Se perguntarem: Se a Ana existe: não, Ana Paula Souza é uma pessoa fictícia, criada só para este exemplo, e os telefones e as datas também são fictícios. Se a plataforma junta sozinha os cadastros antigos: o slide mostra o resultado, um cadastro único de membro, e não promete unificação automática; a migração dos dados é uma etapa da implantação e depende do diagnóstico. Se o cadastro é único entre marcas: cada registro carrega a sua marca e o banco recusa vínculo entre marcas; o exemplo é de três unidades. Não cite números de nenhuma organização real. Fontes: Hoje cada unidade guarda a mesma pessoa no seu formato: nomes de campo diferentes, datas em três formatos, um telefone em conflito na Unidade Norte e um cadastro duplicado na Unidade Sul. No Social App ela vira um único cadastro de membro titular, com campos consistentes, e as unidades que ela usa aparecem como marcadores. O rótulo Titular vem dos modelos de membro do backoffice (Titular padrão, Titular e dependente), chamados de presets no produto. Vínculo do registro com a marca: auditoria de código de 2026-11-30. -->
+</section>

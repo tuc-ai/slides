@@ -1,0 +1,42 @@
+#s12-eventos .k-body { gap: 32px; }
+#s12-eventos .c12 { display: grid; grid-template-columns: 540px 400px minmax(0, 1fr); gap: 40px; align-items: start; }
+#s12-eventos .col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+#s12-eventos .step { color: var(--muted); font-size: var(--k-fs-micro); font-weight: 600; }
+#s12-eventos .win-body { gap: 12px; }
+#s12-eventos .g2 { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, .8fr); gap: 10px 14px; }
+#s12-eventos .win .btn { align-self: flex-end; }
+#s12-eventos .ph { position: relative; gap: 6px; }
+#s12-eventos .ph .sub { white-space: nowrap; }
+#s12-eventos .tk {
+    position: relative; display: flex; flex-direction: column; gap: 4px; padding: 14px 16px 12px;
+    border: 1px solid var(--app-border); border-radius: var(--app-r-2xl); background: var(--app-card); box-shadow: var(--app-shadow);
+}
+#s12-eventos .tk-t { font-size: var(--k-fs-small); font-weight: 700; }
+#s12-eventos .tk-paid { display: flex; align-items: center; justify-content: space-between; }
+#s12-eventos .tk-cut { position: relative; height: 28px; margin: 0 -16px; }
+#s12-eventos .tk-cut::before {
+    content: ""; position: absolute; left: 22px; right: 22px; top: 13px; height: 2px;
+    background: repeating-linear-gradient(90deg, var(--app-border-strong) 0 6px, transparent 6px 12px);
+}
+#s12-eventos .tk-cut::after {
+    content: ""; position: absolute; inset: 0 -15px; pointer-events: none;
+    background: radial-gradient(circle, var(--app-bg) 0 13px, var(--app-border) 13px 14px, transparent 14px) left / 28px 28px no-repeat,
+        radial-gradient(circle, var(--app-bg) 0 13px, var(--app-border) 13px 14px, transparent 14px) right / 28px 28px no-repeat;
+}
+#s12-eventos .tk-qr {
+    align-self: center; display: block; width: 112px; height: 112px; padding: 8px;
+    border: 1px solid var(--app-border); border-radius: var(--app-r-lg); background: var(--app-card);
+}
+#s12-eventos .tk-qr svg { display: block; width: 100%; height: 100%; }
+#s12-eventos .tk-code { align-self: center; font-weight: 700; letter-spacing: 3px; }
+#s12-eventos .tk-ok {
+    align-self: center; display: inline-flex; align-items: center; gap: 6px; padding: 4px 14px; border-radius: var(--k-r-pill);
+    background: var(--app-success-tint); color: var(--app-success-strong); font-weight: 600;
+}
+#s12-eventos .tk-hint { text-align: center; color: var(--app-muted); }
+#s12-eventos .qt { display: flex; gap: 6px; }
+#s12-eventos .qt span { padding: 4px 12px; border-radius: var(--k-r-pill); color: var(--muted); white-space: nowrap; }
+#s12-eventos .qt .on { background: var(--k-tint); color: var(--blue); font-weight: 600; }
+#s12-eventos .tr { grid-template-columns: minmax(0, 1fr) 150px 120px; }
+#s12-eventos .cell { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+#s12-eventos .cell b, #s12-eventos .cell .sub, #s12-eventos .cell > span { white-space: nowrap; }

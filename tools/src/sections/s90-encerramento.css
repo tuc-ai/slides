@@ -1,0 +1,20 @@
+/* contact: empty in the file; the presenter types it in edit mode (E), as in s82-encerramento of the sales deck */
+#s90-encerramento .s90-contact {
+    font-size: var(--k-fs-body);
+    line-height: 1.4;
+    color: var(--on-blue);
+}
+
+#s90-encerramento .s90-contact:empty {
+    display: none;
+}
+
+body.editing #s90-encerramento .s90-contact:empty {
+    display: block;
+}
+
+body.editing #s90-encerramento .s90-contact:empty::before {
+    content: "Nome · e-mail · telefone";
+    color: var(--on-blue-soft);
+    opacity: 0.7;
+}

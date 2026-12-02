@@ -1,0 +1,52 @@
+<section class="slide k" id="s86b-ia-ocr" data-id="s86b-ia-ocr" aria-roledescription="slide"
+    aria-label="Análise da IA">
+    <div class="k-body">
+        <div class="k-head">
+            <p class="k-eyebrow" data-b="0" data-a="up">Apêndice · Análise da inteligência artificial</p>
+            <h2 class="k-h2" data-b="0" data-a="up">A inteligência artificial confere, <em>a equipe decide</em></h2>
+            <p class="k-lede" data-b="0" data-a="up">Menos conferência manual: cada análise chega com nota, motivo e&nbsp;considerações.</p>
+        </div>
+        <div class="k-split k-fill">
+            <div class="t5-col">
+                <article class="k-card t5-rev" data-b="0" data-a="up" data-t="0.2">
+                    <div class="k-card-top">
+                        <h3 class="k-card-h t5-rev-h"><svg class="i" aria-hidden="true"><use href="#i-sparkles"/></svg>Análise da IA</h3>
+                        <span class="k-chip k-st-live"><svg class="i" aria-hidden="true"><use href="#i-st-live"/></svg>Produto</span>
+                    </div>
+                    <ul class="t5-states" aria-label="Estados da análise">
+                        <li data-b="0" data-a="pop" data-t="0.5">Em análise</li>
+                        <li class="on" data-b="0" data-a="pop" data-t="0.6">Aprovado</li>
+                        <li data-b="0" data-a="pop" data-t="0.7">Reprovado</li>
+                        <li data-b="0" data-a="pop" data-t="0.8">Falhou</li>
+                    </ul>
+                    <dl class="t5-res" data-b="0" data-a="up" data-t="0.9">
+                        <div><dt>Nota</dt><dd><b>92/100</b><span class="t5-ex">exemplo</span></dd></div>
+                        <div><dt>Motivo</dt><dd>Documento legível e dados iguais ao cadastro.</dd></div>
+                        <div><dt>Considerações</dt><dd>Comprovante de endereço com menos de 90 dias.</dd></div>
+                    </dl>
+                </article>
+                <article class="k-card t5-ocr" data-b="0" data-a="up" data-t="0.4">
+                    <div class="k-card-top">
+                        <h3 class="k-card-h">Leitura automática de documentos</h3>
+                        <span class="k-chip k-st-proposed"><svg class="i" aria-hidden="true"><use href="#i-st-proposed"/></svg>Implantação</span>
+                    </div>
+                    <p>Ler RG, CPF e comprovantes e preencher os campos sozinho.</p>
+                </article>
+            </div>
+            <aside class="k-ia" data-b="0" data-a="up" data-t="0.3">
+                <div class="k-ia-head"><span class="k-ia-badge"><svg class="i" aria-hidden="true"><use href="#i-sparkles"/></svg>IA</span></div>
+                <h3 class="k-ia-h">Ela sugere, a equipe decide</h3>
+                <ul class="k-ia-list">
+                    <li><svg class="i" aria-hidden="true"><use href="#i-message-circle"/></svg>Modo consultivo: só sugere.</li>
+                    <li><svg class="i" aria-hidden="true"><use href="#i-shield-check"/></svg>Modo bloqueio: passar por cima pede justificativa e fica auditado.</li>
+                    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Modo aprovação: uma pessoa aprova antes.</li>
+                    <li><svg class="i" aria-hidden="true"><use href="#i-bot"/></svg>Até 3 provedores em sequência, se&nbsp;um&nbsp;falhar.</li>
+                    <li><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg>Sem resposta, nada passa sozinho.</li>
+                </ul>
+                <p class="k-ia-note">Instruções por campo, definidas pela&nbsp;organização.</p>
+            </aside>
+        </div>
+    </div>
+    <div class="k-foot"><span><span class="k-foot-brand">Social App</span> · <a class="k-jump" href="#s83-apendice"><span aria-hidden="true">↑</span> Apêndice</a></span><span><span class="k-foot-num"></span> / <span data-pages></span></span></div>
+    <!-- Notas: Fala: A IA faz a primeira conferência do cadastro e entrega à equipe uma nota, o motivo e as considerações; quem decide é a pessoa. São três modos: a IA só sugere, bloqueia até alguém justificar, ou pede a aprovação de uma pessoa antes. Isto já está em produção. A leitura automática de documentos, que preencheria os campos sozinha, é uma proposta. Transição: Volte ao índice pelo link Apêndice do rodapé, ou siga para "Cada tipo de item pede os campos certos". Se perguntarem: A nota 92/100, o motivo e as considerações da tela são um exemplo. As instruções de IA são por campo e definidas pela organização, nos modelos dela. São até 3 provedores de IA em sequência, e o seguinte só entra se o anterior falhar; se nenhum responde, a análise falha e nada é aprovado sozinho. No modo bloqueio, passar por cima exige justificativa e fica auditado. Cuidado ao falar: os dados pessoais do documento vão para o provedor de IA escolhido; isso precisa constar no contrato e no aviso de privacidade. A leitura automática de documentos (OCR nos documentos do CRM) é em Implantação: hoje existe OCR só na moderação de conteúdo, que lê texto em imagens publicadas para moderar e não preenche cadastro. Fontes: A análise da IA existe no backoffice em apps/backoffice-web-next/src/blueprints/ai-review/ai-review.client.tsx, estados em :11 (Em análise, Aprovado, Reprovado, Falhou), Motivo e Considerações em :17-18, tons em :38-40 e a nota no formato {score}/100 em :77. Rótulos pt-BR em apps/backoffice-web-next/src/shared/i18n/locales/pt-BR/common.json:274-286 ("Análise da IA", Nota, Motivo, Considerações); a aba IA do drawer do membro está em members.json:190. Modos e provedores: as instruções por campo ficam nos presets da organização; cadeia de fallback de até 3 provedores, num worker assíncrono; modo consultivo, modo bloqueio (resposta 422; passar por cima exige justificativa e é auditado) e modo aprovação; se nenhum provedor responde, falha fechado (resposta 503). OCR da moderação de conteúdo: código do produto, campo ocrText, modelo de IA configurado. -->
+</section>

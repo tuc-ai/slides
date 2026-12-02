@@ -1,0 +1,140 @@
+#s52-paineis .p52-grid {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+    align-items: start;
+}
+
+#s52-paineis .p52-win {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    border: 1px solid var(--k-tint-line);
+    border-radius: var(--k-r);
+    background: var(--paper);
+    box-shadow: var(--k-shadow-window);
+    color: var(--ink);
+}
+
+#s52-paineis .p52-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 44px;
+    padding: 0 16px;
+    background: var(--paper-2);
+    border-bottom: 1px solid var(--k-tint-line);
+    border-radius: var(--k-r) var(--k-r) 0 0;
+    font-family: var(--f-mono);
+    font-size: var(--k-fs-micro);
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+#s52-paineis .p52-bar i {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--k-tint-line);
+}
+
+#s52-paineis .p52-bar span {
+    margin-left: 12px;
+}
+
+#s52-paineis .p52-body {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px 24px 24px;
+}
+
+#s52-paineis .p52-h {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    font-family: var(--f-display);
+    font-size: 28px;
+    font-weight: 700;
+}
+
+#s52-paineis .p52-h .i {
+    width: 26px;
+    height: 26px;
+    color: var(--blue);
+}
+
+#s52-paineis .p52-kpis,
+#s52-paineis .p52-load {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+}
+
+#s52-paineis .p52-kpis li {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 0;
+    border-top: 1px solid var(--k-tint-line);
+    font-size: var(--k-fs-micro);
+    color: var(--muted);
+}
+
+#s52-paineis .p52-kpis b {
+    font-family: var(--f-display);
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--ink);
+    white-space: nowrap;
+}
+
+#s52-paineis .p52-kpis b.p52-warn {
+    color: var(--k-warm-ink);
+}
+
+#s52-paineis .p52-kpis b.p52-bad {
+    color: var(--alert);
+}
+
+#s52-paineis .p52-sub {
+    margin: 4px 0 0;
+    font-size: var(--k-fs-micro);
+    font-weight: 600;
+    color: var(--ink);
+}
+
+#s52-paineis .p52-load {
+    gap: 10px;
+}
+
+#s52-paineis .p52-load li {
+    display: grid;
+    grid-template-columns: 170px minmax(0, 1fr) 28px;
+    align-items: center;
+    gap: 12px;
+    font-size: var(--k-fs-micro);
+    color: var(--muted);
+}
+
+#s52-paineis .p52-load i {
+    height: 12px;
+    width: var(--w);
+    border-radius: var(--k-r-pill);
+    background: var(--blue);
+}
+
+#s52-paineis .p52-load b {
+    text-align: right;
+    color: var(--ink);
+}
+
+/* One hero figure per panel: the first line of each list. */
+#s52-paineis .p52-kpis li:first-child { padding: 6px 0 14px; border-top: 0; }
+#s52-paineis .p52-kpis li:first-child b { font-size: 48px; line-height: 1; color: var(--blue); }
+#s52-paineis .p52-kpis li:first-child span { font-weight: 600; color: var(--ink); }

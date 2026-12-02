@@ -1,0 +1,21 @@
+#s85-revendedores .k-body { gap: 32px; }
+#s85-revendedores .s21-win { flex: 1; min-height: 0; }
+#s85-revendedores .k-bo-main { position: relative; }
+#s85-revendedores .s21-tabs { display: flex; gap: 28px; padding: 0 22px; border-bottom: 1px solid var(--bo-line); color: var(--bo-muted); }
+#s85-revendedores .s21-tabs > span { display: inline-flex; align-items: center; gap: 10px; padding: 10px 0 12px; border-bottom: 3px solid transparent; margin-bottom: -1px; }
+#s85-revendedores .s21-tabs .s21-tab--on { color: var(--bo-ink); font-weight: 700; border-color: var(--bo-ink); }
+#s85-revendedores .s21-panel { margin: 20px 22px 18px; border: 1px solid var(--bo-line); border-radius: 12px; background: var(--bo-canvas); overflow: hidden; }
+#s85-revendedores .s21-phead { display: flex; align-items: center; gap: 24px; padding: 16px 20px; background: var(--bo-lane); border-bottom: 1px solid var(--bo-line); }
+#s85-revendedores .s21-ptext { display: flex; flex-direction: column; gap: 4px; color: var(--bo-ink); }
+#s85-revendedores .s21-ptext b { font-weight: 700; }
+#s85-revendedores .s21-ptext small { font-size: var(--bo-fs); color: var(--bo-muted); }
+#s85-revendedores .s21-add { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 10px; background: var(--bo-green); color: var(--bo-canvas); font-weight: 700; white-space: nowrap; }
+#s85-revendedores .s21-list { list-style: none; margin: 0; padding: 0; }
+#s85-revendedores .s21-row { position: relative; display: flex; align-items: center; gap: 16px; padding: 10px 20px; border-top: 1px solid var(--bo-line); color: var(--bo-ink); }
+#s85-revendedores .s21-row:first-child { border-top: 0; }
+#s85-revendedores .s21-new { background: var(--bo-green-tint); }
+#s85-revendedores .s21-who { display: flex; flex-direction: column; gap: 2px; }
+#s85-revendedores .s21-who small { font-size: var(--bo-fs); color: var(--bo-muted); }
+#s85-revendedores .s21-act { margin-left: auto; color: var(--bo-muted); }
+#s85-revendedores .s21-toast { position: absolute; top: 58px; right: 22px; display: inline-flex; align-items: center; gap: 12px; padding: 14px 20px; border-radius: 12px; background: var(--bo-dark); color: var(--bo-canvas); box-shadow: var(--k-shadow-card); }
+#s85-revendedores .s21-toast .i { color: var(--bo-green-tint); }

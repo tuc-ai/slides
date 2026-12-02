@@ -1,0 +1,57 @@
+            <section class="slide k" id="s84b-politica" data-id="s84b-politica" aria-roledescription="slide"
+                aria-label="Política de conteúdo">
+                <div class="k-body">
+                    <div class="k-head">
+                        <p class="k-eyebrow" data-b="0" data-a="up">Apêndice · Política de conteúdo</p>
+                        <h2 class="k-h2" data-b="0" data-a="up">Uma regra só, <em>em toda porta de entrada</em></h2>
+                        <p class="k-lede" data-b="0" data-a="up">Nove pontos de entrada protegidos, com cada decisão registrada para auditoria.</p>
+                    </div>
+                    <div class="k-chip-slot" data-b="2" data-a="pop" data-t="0.7"><span class="k-chip k-st-live"><svg class="i" aria-hidden="true"><use href="#i-st-live"/></svg>Produto</span></div>
+                    <div class="s84-row">
+                        <div class="s84-left">
+                            <ul class="s84-grid" data-b="0" data-a="up" data-t="0.15" data-stg>
+                                <li><svg class="i" aria-hidden="true"><use href="#i-megaphone"/></svg>Publicação</li>
+                                <li><svg class="i" aria-hidden="true"><use href="#i-message-circle"/></svg>Comentário</li>
+                                <li><svg class="i" aria-hidden="true"><use href="#i-store"/></svg>Produto</li>
+                                <li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg>Comunidade</li>
+                                <li><svg class="i" aria-hidden="true"><use href="#i-calendar-days"/></svg>Evento</li>
+                                <li><svg class="i" aria-hidden="true"><use href="#i-user-round"/></svg>Perfil</li>
+                                <li><svg class="i" aria-hidden="true"><use href="#i-messages-square"/></svg>Mensagem</li>
+                                <li><svg class="i" aria-hidden="true"><use href="#i-file"/></svg>Anexo</li>
+                                <li><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg>Canal cifrado</li>
+                            </ul>
+                            <ul class="s84-pol" data-b="1" data-a="up">
+                                <li><b>Crítica ou alta</b><span class="s84-t s84-no">Barrada</span></li>
+                                <li><b>Média, tolerância zero</b><span class="s84-t s84-rev">A revisar</span></li>
+                                <li><b>Média</b><span class="s84-t s84-flag">Marcada</span></li>
+                                <li><b>Baixa</b><span class="s84-t s84-ok">Aprovada</span></li>
+                            </ul>
+                        </div>
+                        <div class="s84-win" data-b="2" data-a="up" role="img" aria-label="Backoffice, página Moderação, aba IA com a análise de um anexo barrado">
+                            <div class="s84-bar" aria-hidden="true"><i></i><i></i><i></i><span>Backoffice · Moderação</span></div>
+                            <div class="s84-app" aria-hidden="true">
+                                <div class="s84-rail"><span class="s84-on"><svg class="i"><use href="#i-flag"/></svg></span><span><svg class="i"><use href="#i-users"/></svg></span><span><svg class="i"><use href="#i-store"/></svg></span></div>
+                                <div class="s84-main">
+                                    <b class="s84-title">Moderação</b>
+                                    <div class="s84-tabs"><span>Publicações</span><span>Denúncias</span><span class="s84-on">IA</span></div>
+                                    <div class="s84-q"><span>A revisar</span><span class="s84-on">Barradas</span><span>Aprovadas</span></div>
+                                    <div class="s84-tb">
+                                        <div class="s84-th"><span>Conteúdo</span><span>Severidade</span></div>
+                                        <div class="s84-tr s84-sel"><span>Anexo</span><span class="s84-sev">Alta</span></div>
+                                        <div class="s84-tr"><span>Comentário</span><span class="s84-sev">Crítica</span></div>
+                                    </div>
+                                </div>
+                                <div class="s84-drawer">
+                                    <b>Análise da IA</b>
+                                    <small>Texto da imagem (OCR)</small>
+                                    <p class="s84-ocr">"Ganhe um prêmio: confirme sua senha neste link"</p>
+                                    <small>Evidência</small>
+                                    <p>Guardada em registro&nbsp;restrito</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="k-foot"><span><span class="k-foot-brand">Social App</span> · <a class="k-jump" href="#s83-apendice"><span aria-hidden="true">↑</span> Apêndice</a></span><span><span class="k-foot-num"></span> / <span data-pages></span></span></div>
+                <!-- Notas: Fala: A mesma política de conteúdo vale nas nove entradas onde alguém escreve ou envia algo, da publicação ao canal cifrado: a equipe não precisa cuidar de cada entrada de um jeito. (clique 1) A severidade decide o destino: crítica ou alta é barrada na hora, média em categoria de tolerância zero vai para revisão da equipe, outra média fica marcada e baixa é aprovada. (clique 2) No backoffice, a equipe abre a fila da IA e vê, em cada caso, a análise, o texto lido na imagem e a evidência guardada para auditoria. Transição: Volte ao índice pelo link Apêndice do rodapé, ou siga para "A comunidade escolhe quem revende". Se perguntarem: Se o provedor de IA estiver fora do ar: o que acontece (deixar passar ou barrar) é uma configuração; nunca diga que nada passa sem análise. O que o autor recebe quando o conteúdo é barrado: a API responde HTTP 422 nas nove superfícies (criar publicação, criar e editar comentário, criar produto, criar comunidade, criar evento da comunidade, editar o próprio perfil, enviar mensagem, enviar anexo e validar o canal cifrado); no slide aparece só "Barrada". Categorias de tolerância zero: menores, armas, drogas, conteúdo sexual, golpe e phishing. Mídia: é analisada no envio, com um worker de reserva a cada 30 s; a equipe recebe uma notificação TRUST_SAFETY, para quem tem a permissão trust-safety:moderate. Evidência: no slide aparece como "Guardada em registro restrito"; o nome técnico é a tabela content_safety_reviews, onde cada análise fica guardada com classificação, severidade, confiança, o modelo de IA usado e a versão da política. Canal cifrado: o texto da mensagem chega ao servidor em claro para esta análise e só depois é cifrado no aparelho; anexos não são cifrados (detalhe em [[s93-criptografia]]). As linhas da fila, o texto do OCR e o conteúdo da gaveta são casos de exemplo. Fontes: RFC 0005 de trust-safety: as nove superfícies e a resposta 422; análise pelo modelo de IA configurado (código do produto). Backoffice, página Moderação (código do produto): abas Publicações, Denúncias e IA; a fila da IA separa A revisar, Barradas e Aprovadas, com Severidade Baixa, Média, Alta e Crítica; a gaveta mostra Análise da IA, Texto da imagem (OCR) e Evidência. Provedor de IA fora do ar e texto em claro para a moderação: auditoria de código de 2026-11-30. Cliques: 1 mostra a regra por severidade; 2 mostra a janela do backoffice e o status. -->
+            </section>

@@ -1,0 +1,3 @@
+#s30-crm .k-body { gap: 32px; }
+#s30-crm .s30-win { flex: 1; min-height: 0; }
+#s30-crm .s30-move { position: relative; z-index: 2; }
