@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social App - material comercial</title>
+<meta name="description" content="Apresentação comercial e catálogo de funcionalidades do Social App.">
+<meta name="theme-color" content="#001F52">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 48'%3E%3Cg fill='%2332BC80'%3E%3Ccircle cx='22.67' cy='8.4' r='6.55'/%3E%3Ccircle cx='21.42' cy='31.3' r='14.85'/%3E%3C/g%3E%3Cg fill='%232B79E3'%3E%3Ccircle cx='41.33' cy='8.4' r='6.55'/%3E%3Cpath d='M32 20.88A14.85 14.85 0 1 1 32 41.72z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --navy-deep: #001F52;
+    --navy: #002D72;
+    --blue: #004C9E;
+    --yellow: #F6BE00;
+    --mint: #32BC80;
+    --paper: #F3F4F1;
+    --white: #fff;
+    --ink: #1B2533;
+    --muted: #4A5566;
+    --ok: #1E7B4A;
+    --line: #D9DCD6;
+    --on-dark: #fff;
+    --on-dark-soft: #C9D6EA;
+    --f-display: "Archivo", "Public Sans", system-ui, sans-serif;
+    --f-body: "Public Sans", system-ui, sans-serif;
+    --wrap: 1240px;
+    --gutter: clamp(20px, 4vw, 48px);
+    --overlap: clamp(72px, 12vw, 200px);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+    margin: 0;
+    font: 400 1.0625rem/1.6 var(--f-body);
+    color: var(--ink);
+    background: var(--paper);
+    -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p, ul, ol, dl, dd { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+a { color: inherit; }
+svg.i { width: 1.25em; height: 1.25em; flex: none; }
+
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
+.top :focus-visible { outline-color: var(--yellow); }
+
+.wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gutter); }
+
+/* Logo */
+.logo { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--on-dark); }
+.logo svg { width: 44px; height: 33px; }
+.logo span { font: 700 1.25rem/1 var(--f-display); font-variation-settings: "wdth" 108; letter-spacing: -0.01em; }
+
+/* Navy band */
+.top {
+    background: var(--navy-deep);
+    color: var(--on-dark);
+    padding-bottom: calc(var(--overlap) + 56px);
+}
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 28px; padding-bottom: 28px; }
+.bar nav { display: flex; gap: 8px; }
+.bar nav a {
+    font: 600 0.9375rem/1 var(--f-body);
+    color: var(--on-dark-soft);
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 999px;
+}
+.bar nav a:hover { color: var(--on-dark); background: rgba(255, 255, 255, 0.08); }
+
+.intro { padding-top: clamp(40px, 8vw, 104px); }
+.intro h1 {
+    font-family: var(--f-display);
+    font-weight: 800;
+    font-variation-settings: "wdth" 118;
+    font-size: clamp(2.5rem, 7vw, 5.5rem);
+    line-height: 0.98;
+    letter-spacing: -0.025em;
+    max-width: 13ch;
+    text-wrap: balance;
+}
+.intro p {
+    margin-top: 28px;
+    max-width: 56ch;
+    font-size: clamp(1.0625rem, 1.6vw, 1.25rem);
+    line-height: 1.55;
+    color: var(--on-dark-soft);
+    text-wrap: pretty;
+}
+
+/* Documents */
+.docs {
+    display: grid;
+    grid-template-columns: 7fr 5fr;
+    gap: clamp(28px, 4vw, 56px);
+    align-items: start;
+    margin-top: calc(var(--overlap) * -1);
+}
+.doc { display: flex; flex-direction: column; min-width: 0; }
+
+.stage {
+    position: relative;
+    display: block;
+    aspect-ratio: 16 / 9;
+    border-radius: 20px;
+    overflow: hidden;
+    background: var(--navy);
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.10), 0 40px 80px -40px rgba(0, 20, 60, 0.75);
+}
+.stage iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    pointer-events: none;
+}
+.stage::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: inset 0 0 0 0 var(--yellow);
+    transition: box-shadow 160ms ease;
+}
+.stage:hover::after { box-shadow: inset 0 0 0 4px var(--yellow); }
+
+.doc-body { padding-top: 28px; }
+.doc h2 {
+    font-family: var(--f-display);
+    font-weight: 700;
+    font-variation-settings: "wdth" 104;
+    font-size: clamp(1.5rem, 2.4vw, 2rem);
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    color: var(--navy-deep);
+}
+.doc h2 a { text-decoration: none; }
+.doc h2 a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.doc-body > p { margin-top: 12px; max-width: 60ch; color: var(--muted); text-wrap: pretty; }
+
+.parts { margin-top: 24px; border-top: 1px solid var(--line); }
+.parts a {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 13px 4px;
+    border-bottom: 1px solid var(--line);
+    text-decoration: none;
+    font-weight: 600;
+    color: var(--ink);
+}
+.parts a:hover { color: var(--blue); background: rgba(0, 76, 158, 0.04); }
+.parts svg.i { color: var(--blue); }
+.parts b { font-weight: 600; flex: 1; }
+.parts small { font-size: 0.9375rem; font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.open {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+    gap: 10px;
+    margin-top: 28px;
+    padding: 15px 26px;
+    border-radius: 999px;
+    background: var(--blue);
+    color: var(--white);
+    font: 700 1rem/1 var(--f-body);
+    text-decoration: none;
+}
+.open:hover { background: var(--navy); }
+
+/* Presenting */
+.howto { margin-top: clamp(56px, 8vw, 96px); padding: clamp(40px, 6vw, 72px) 0; border-top: 1px solid var(--line); }
+.howto h2 {
+    font-family: var(--f-display);
+    font-weight: 700;
+    font-variation-settings: "wdth" 104;
+    font-size: clamp(1.5rem, 2.4vw, 2rem);
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    color: var(--navy-deep);
+}
+.howto-lead { margin-top: 12px; color: var(--muted); max-width: 60ch; }
+.howto h3 { font: 700 1.0625rem/1.3 var(--f-body); color: var(--navy-deep); margin-bottom: 14px; }
+.howto-cols { display: grid; grid-template-columns: 7fr 5fr; gap: clamp(32px, 5vw, 72px); margin-top: 40px; }
+
+.keys li { display: grid; grid-template-columns: 10rem 1fr; gap: 16px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.keys li:first-child { border-top: 1px solid var(--line); }
+.keys span { color: var(--muted); font-size: 1rem; line-height: 1.45; }
+kbd {
+    display: inline-block;
+    min-width: 2em;
+    padding: 3px 8px 2px;
+    margin-right: 4px;
+    border: 1px solid #B9BEC6;
+    border-bottom-width: 3px;
+    border-radius: 6px;
+    background: var(--white);
+    font: 600 0.875rem/1.4 var(--f-body);
+    color: var(--ink);
+    text-align: center;
+}
+
+.seals li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.seals li:first-child { border-top: 1px solid var(--line); }
+.seals p { margin-top: 6px; color: var(--muted); font-size: 1rem; line-height: 1.45; }
+.chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 4px 12px 4px 9px;
+    border-radius: 999px;
+    border: 1.5px solid transparent;
+    font: 600 0.875rem/1.3 var(--f-body);
+}
+.chip svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.chip-live { background: var(--ok); color: var(--white); }
+.chip-rollout { background: #EAF1F9; border-color: var(--blue); color: var(--blue); }
+.chip-proposed { border-style: dashed; border-color: var(--muted); color: var(--muted); }
+
+.foot { padding: 28px 0 40px; border-top: 1px solid var(--line); }
+.foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; color: var(--muted); font-size: 0.9375rem; }
+.foot .logo { color: var(--navy-deep); }
+.foot .logo svg { width: 32px; height: 24px; }
+.foot .logo span { font-size: 1rem; }
+
+@media (max-width: 960px) {
+    .docs { grid-template-columns: 1fr; gap: 64px; }
+}
+@media (max-width: 620px) {
+    .bar nav { display: none; }
+    .howto-cols { grid-template-columns: 1fr; }
+    .keys li { grid-template-columns: 8rem 1fr; }
+    .open { align-self: stretch; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .stage::after { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+        <linearGradient id="sheen" gradientUnits="userSpaceOnUse" x1="26" y1="1" x2="38" y2="47"><stop offset="0" stop-color="#fff" stop-opacity=".4"/><stop offset=".46" stop-color="#fff" stop-opacity="0"/><stop offset=".46" stop-color="#001F52" stop-opacity="0"/><stop offset="1" stop-color="#001F52" stop-opacity=".24"/></linearGradient>
+    </defs>
+    <symbol id="logo" viewBox="0 0 64 48">
+        <g style="fill:var(--logo-mint, #6ADEA6)"><circle cx="22.67" cy="8.4" r="6.55"/><circle cx="21.42" cy="31.3" r="14.85"/></g>
+        <g fill="url(#sheen)"><circle cx="22.67" cy="8.4" r="6.55"/><circle cx="21.42" cy="31.3" r="14.85"/></g>
+        <g style="fill:var(--logo-blue, #4392F4)"><circle cx="41.33" cy="8.4" r="6.55"/><path d="M32 20.88A14.85 14.85 0 1 1 32 41.72z"/></g>
+        <g fill="url(#sheen)"><circle cx="41.33" cy="8.4" r="6.55"/><path d="M32 20.88A14.85 14.85 0 1 1 32 41.72z"/></g>
+        <path style="fill:var(--logo-blue, #4392F4)" d="M14.58 32.5C18.1 31.75 21.05 29.48 23.71 27.36A1.6 1.6 0 0 1 25.63 27.3L33.96 30.24 32 31.8C27.6 35.3 21.6 37.45 15.1 37.45A2.5 2.5 0 0 1 14.58 32.5z"/>
+        <path fill="url(#sheen)" d="M14.58 32.5C18.1 31.75 21.05 29.48 23.71 27.36A1.6 1.6 0 0 1 25.63 27.3L33.96 30.24 32 31.8C27.6 35.3 21.6 37.45 15.1 37.45A2.5 2.5 0 0 1 14.58 32.5z"/>
+        <path style="fill:var(--logo-mint, #6ADEA6)" d="M24.29 17.74A11 11 0 0 1 32.5 21.41C37.16 26.63 41.82 31.43 49.25 32.47A2.5 2.5 0 0 1 48.9 37.45C43.9 37.45 39.88 37.38 36.21 34.78L22 24.73z"/>
+        <path fill="url(#sheen)" d="M24.29 17.74A11 11 0 0 1 32.5 21.41C37.16 26.63 41.82 31.43 49.25 32.47A2.5 2.5 0 0 1 48.9 37.45C43.9 37.45 39.88 37.38 36.21 34.78L22 24.73z"/>
+    </symbol>
+    <symbol id="i-slides" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M4 3.5H20A1.5 1.5 0 0 1 21.5 5V16A1.5 1.5 0 0 1 20 17.5H13V19.5H16.5V21H7.5V19.5H11V17.5H4A1.5 1.5 0 0 1 2.5 16V5A1.5 1.5 0 0 1 4 3.5Z M6.5 7.5H12.5V9H6.5Z M6.5 10.75H17.5V12.25H6.5Z"/></symbol>
+    <symbol id="i-appendix" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M6 2.5H14.5L19.5 7.5V20A1.5 1.5 0 0 1 18 21.5H6A1.5 1.5 0 0 1 4.5 20V4A1.5 1.5 0 0 1 6 2.5Z M8 11H16V12.5H8Z M8 14.5H16V16H8Z M8 18H13V19.5H8Z"/></symbol>
+    <symbol id="i-messages-square" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M4.5 2.5H13.5A2 2 0 0 1 15.5 4.5V5A2 2 0 0 1 13.5 7H10.5A3.5 3.5 0 0 0 7 10.5V12L3.561 15.439Q2.5 16.5 2.5 15V4.5A2 2 0 0 1 4.5 2.5Z M10.5 8.5H19.5A2 2 0 0 1 21.5 10.5V20.3Q21.5 21.5 20.651 20.651L17.5 17.5H10.5A2 2 0 0 1 8.5 15.5V10.5A2 2 0 0 1 10.5 8.5Z"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M5.6 3H18.4Q19.5 3 19.848 4.044L21.5 9A2.375 2.375 0 0 1 16.75 9A2.375 2.375 0 0 1 12 9A2.375 2.375 0 0 1 7.25 9A2.375 2.375 0 0 1 2.5 9L4.152 4.044Q4.5 3 5.6 3Z M4 12.875H20V19Q20 21 18 21H15Q14 21 14 20V17Q14 16 13 16H11Q10 16 10 17V20Q10 21 9 21H6Q4 21 4 19Z"/></symbol>
+    <symbol id="i-users-round" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M13 7.5A4 4 0 0 1 5 7.5A4 4 0 0 1 13 7.5Z M20.5 7.5A3 3 0 0 1 14.5 7.5A3 3 0 0 1 20.5 7.5Z M2 20.5A7 6.5 0 0 1 16 20.5Q16 21.5 15 21.5H3Q2 21.5 2 20.5Z M17.5 14A4.5 6.5 0 0 1 22 20.5Q22 21.5 21 21.5H17.5Z"/></symbol>
+    <symbol id="i-life-buoy" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M5.930 4.692A9.5 9.5 0 0 1 18.070 4.692L14.141 8.621A4 4 0 0 0 9.859 8.621Z M19.308 5.930A9.5 9.5 0 0 1 19.308 18.070L15.379 14.141A4 4 0 0 0 15.379 9.859Z M18.070 19.308A9.5 9.5 0 0 1 5.930 19.308L9.859 15.379A4 4 0 0 0 14.141 15.379Z M4.692 18.070A9.5 9.5 0 0 1 4.692 5.930L8.621 9.859A4 4 0 0 0 8.621 14.141Z"/></symbol>
+    <symbol id="i-app" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M7.5 1.5H16.5A2.5 2.5 0 0 1 19 4V20A2.5 2.5 0 0 1 16.5 22.5H7.5A2.5 2.5 0 0 1 5 20V4A2.5 2.5 0 0 1 7.5 1.5Z M7 4H17V18H7Z M8.25 5.5H11.5V8.75H8.25Z M12.5 5.5H15.75V8.75H12.5Z M8.25 9.75H11.5V13H8.25Z M12.5 9.75H15.75V13H12.5Z M8.25 14.25H15.75V16.5H8.25Z M10.5 19.6H13.5V20.9H10.5Z"/></symbol>
+    <symbol id="i-st-live" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 5-5"/></symbol>
+    <symbol id="i-st-rollout" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-st-proposed" viewBox="0 0 24 24"><path d="M10.1 3.2a9 9 0 0 1 3.8 0M17.3 4.7a9 9 0 0 1 2 2M20.8 10.1a9 9 0 0 1 0 3.8M19.3 17.3a9 9 0 0 1-2 2M13.9 20.8a9 9 0 0 1-3.8 0M6.7 19.3a9 9 0 0 1-2-2M3.2 13.9a9 9 0 0 1 0-3.8M4.7 6.7a9 9 0 0 1 2-2"/></symbol>
+</svg>
+
+<header class="top">
+    <div class="wrap bar">
+        <a class="logo" href="./" aria-label="Social App, página inicial">
+            <svg viewBox="0 0 64 48" aria-hidden="true"><use href="#logo"/></svg>
+            <span>Social App</span>
+        </a>
+        <nav aria-label="Documentos">
+            <a href="pitch/">Apresentação</a>
+            <a href="tools/">Funcionalidades</a>
+        </nav>
+    </div>
+    <div class="wrap intro">
+        <h1>Material comercial do Social App</h1>
+        <p>A apresentação conduz a reunião com o cliente. O catálogo detalha cada funcionalidade com o status de hoje. Os dois abrem no navegador e saem em PDF.</p>
+    </div>
+</header>
+
+<main>
+    <div class="wrap docs">
+        <article class="doc" aria-labelledby="pitch-h">
+            <a class="stage" href="pitch/" tabindex="-1" aria-hidden="true">
+                <iframe src="pitch/#s01-capa" title="Prévia da apresentação comercial" tabindex="-1" loading="lazy"></iframe>
+            </a>
+            <div class="doc-body">
+                <h2 id="pitch-h"><a href="pitch/">Apresentação comercial</a></h2>
+                <p>O problema, os quatro produtos, controle de acesso, inteligência artificial, segurança e o projeto de implantação. O apêndice guarda os detalhes para as perguntas.</p>
+                <ul class="parts" aria-label="Partes da apresentação">
+                    <li><a href="pitch/"><svg class="i" aria-hidden="true"><use href="#i-slides"/></svg><b>Fluxo principal</b><small>27 slides</small></a></li>
+                    <li><a href="pitch/#s83-apendice"><svg class="i" aria-hidden="true"><use href="#i-appendix"/></svg><b>Apêndice de produto e segurança</b><small>23 slides</small></a></li>
+                </ul>
+                <a class="open" href="pitch/">Abrir a apresentação</a>
+            </div>
+        </article>
+
+        <article class="doc" aria-labelledby="tools-h">
+            <a class="stage" href="tools/" tabindex="-1" aria-hidden="true">
+                <iframe src="tools/" title="Prévia do catálogo de funcionalidades" tabindex="-1" loading="lazy"></iframe>
+            </a>
+            <div class="doc-body">
+                <h2 id="tools-h"><a href="tools/">Funcionalidades por produto</a></h2>
+                <p>Para consultar e anexar à proposta: cada funcionalidade com seu selo de status.</p>
+                <ul class="parts" aria-label="Produtos no catálogo">
+                    <li><a href="tools/#s10-comunidade"><svg class="i" aria-hidden="true"><use href="#i-messages-square"/></svg><b>Comunicação</b><small>42 itens</small></a></li>
+                    <li><a href="tools/#s20-marketplace"><svg class="i" aria-hidden="true"><use href="#i-store"/></svg><b>Marketplace</b><small>34 itens</small></a></li>
+                    <li><a href="tools/#s30-crm"><svg class="i" aria-hidden="true"><use href="#i-users-round"/></svg><b>CRM</b><small>47 itens</small></a></li>
+                    <li><a href="tools/#s40-helpdesk"><svg class="i" aria-hidden="true"><use href="#i-life-buoy"/></svg><b>Helpdesk</b><small>38 itens</small></a></li>
+                    <li><a href="tools/#s50-app-erp"><svg class="i" aria-hidden="true"><use href="#i-app"/></svg><b>App do ERP</b><small>6 tipos</small></a></li>
+                </ul>
+                <a class="open" href="tools/">Abrir o catálogo</a>
+            </div>
+        </article>
+    </div>
+
+    <section class="howto" aria-labelledby="howto-h">
+        <div class="wrap">
+            <div>
+                <h2 id="howto-h">Na hora de apresentar</h2>
+                <p class="howto-lead">Os dois documentos usam os mesmos comandos e o mesmo selo de status. Para mudar um texto de vez, edite o código-fonte e gere o HTML de novo.</p>
+            </div>
+            <div class="howto-cols">
+                <div>
+                    <h3>Teclado</h3>
+                    <ul class="keys">
+                        <li><span><kbd>→</kbd><kbd>Espaço</kbd></span><span>Avança</span></li>
+                        <li><span><kbd>←</kbd></span><span>Volta</span></li>
+                        <li><span><kbd>Home</kbd><kbd>End</kbd></span><span>Primeiro e último slide</span></li>
+                        <li><span><kbd>F</kbd></span><span>Tela cheia</span></li>
+                        <li><span><kbd>E</kbd></span><span>Modo de edição, salvo só neste navegador</span></li>
+                        <li><span><kbd>Ctrl</kbd><kbd>P</kbd></span><span>Salvar como PDF, sem margens e com gráficos de plano de fundo</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Selos de status</h3>
+                    <ul class="seals">
+                        <li><span class="chip chip-live"><svg aria-hidden="true"><use href="#i-st-live"/></svg>Produto</span><p>Já funciona no produto hoje.</p></li>
+                        <li><span class="chip chip-rollout"><svg aria-hidden="true"><use href="#i-st-rollout"/></svg>Customização</span><p>Existe e é ajustado para o cliente.</p></li>
+                        <li><span class="chip chip-proposed"><svg aria-hidden="true"><use href="#i-st-proposed"/></svg>Implantação</span><p>Entra com o projeto de implantação.</p></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="foot">
+    <div class="wrap">
+        <a class="logo" href="./" aria-label="Social App, página inicial" style="--logo-mint:#32BC80;--logo-blue:#2B79E3">
+            <svg viewBox="0 0 64 48" aria-hidden="true"><use href="#logo"/></svg>
+            <span>Social App</span>
+        </a>
+        <span>Feito para sua comunidade</span>
+    </div>
+</footer>
+
+<script>
+/* Prévias: esconde os controles de navegação do deck dentro do iframe (mesma origem). */
+document.querySelectorAll(".stage iframe").forEach(function (frame) {
+    function hideControls() {
+        try {
+            var doc = frame.contentDocument;
+            if (!doc || !doc.head || doc.getElementById("preview-css")) return;
+            var style = doc.createElement("style");
+            style.id = "preview-css";
+            style.textContent = ".deck-controls{display:none!important}";
+            doc.head.appendChild(style);
+        } catch (e) { /* outra origem: mantém os controles */ }
+    }
+    frame.addEventListener("load", hideControls);
+    hideControls();
+});
+</script>
+</body>
+</html>
