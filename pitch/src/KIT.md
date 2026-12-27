@@ -144,10 +144,10 @@ window.DECK.onLeave('my-slide', (slide) => {
 ```
 
 - Sizes: `k-logo--sm` 32px, default 96px, `k-logo--lg` 240px, `k-logo--xl` 480px, or set `--k-logo-size`. Works from 32 to 480px.
-- Art: mint figure left (`logo-sa-l`), blue figure right (`logo-sa-r`, a crescent so the mint body sits in front), mint arm across the blue body (`logo-sa-h`, with a darker edge stroke).
-- Color: tokens on `.k-logo`: `--k-logo-mint`, `--k-logo-blue`, `--k-logo-arm`, `--k-logo-edge`, with brighter values inside `.k-dark` / `.on-dark` (or `.k-logo.on-dark`). The soft light-to-shade gradient is the theme-neutral overlay `#logo-sa-sheen`: gradient stops do not inherit custom properties through `<use>`, so color stays in the token fills. The word uses `currentColor` (`--navy` on paper, `--on-blue` on dark).
+- Art: the icon of the app. The tile with the brand gradient (`logo-sa-l`) and the white S of two swallows on it (`logo-sa-h`). `logo-sa-r` is empty.
+- Color: the icon is the same on paper and on dark. The word uses `currentColor` (`--navy` on paper, `--on-blue` on dark).
 - `k-logo-word` is optional. Keep `role="img"` and the aria-label on the wrapper.
-- `data-play` plays the entrance (figures slide together, the arm pops, then the word). `data-b` / `data-t` place it on the step timeline. Without JS or under reduced motion the static markup is the final state.
+- `data-play` plays the entrance (the tile slides in, the S pops, then the word). `data-b` / `data-t` place it on the step timeline. Without JS or under reduced motion the static markup is the final state.
 - `#logo-sa` is the whole mark as one symbol for a plain `<svg><use href="#logo-sa"/></svg>`.
 - To swap the art, edit only the symbols `logo-sa-l`, `logo-sa-r`, `logo-sa-h` and `logo-sa` in `sprite.html`.
 - v1 slides were not changed to use it.
