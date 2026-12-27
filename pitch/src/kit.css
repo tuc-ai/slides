@@ -699,8 +699,6 @@
         /* --- logo: art lives only in sprite.html (#logo-sa-l, #logo-sa-r, #logo-sa-h, #logo-sa).
            The static markup IS the final state; engine.js plays the entrance on .k-logo[data-play]. --- */
         .k-logo {
-            --k-logo-mint: #32BC80;
-            --k-logo-blue: #2B79E3;
             --k-logo-size: 96px;
             display: inline-flex;
             align-items: center;
@@ -741,8 +739,6 @@
         .k-dark .k-logo,
         .on-dark .k-logo,
         .k-logo.on-dark {
-            --k-logo-mint: #6ADEA6;
-            --k-logo-blue: #4392F4;
             color: var(--on-blue);
         }
 
